@@ -3,739 +3,2061 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Jesús Ricardo Rodríguez Rivera | Docente, Investigador &amp; Estratega Senior</title>
-  <meta
-    name="description"
-    content="Portafolio ejecutivo y CV de Jesús Ricardo Rodríguez Rivera. Docente e Investigador de la Facultad de Postgrado - UNITEC. Minería de Datos, Data Science & GIS. Más de 30 años de liderazgo estratégico en Tegucigalpa, Honduras."
-  >
-  <meta property="og:title" content="Jesús Ricardo Rodríguez Rivera | Portafolio Ejecutivo">
-  <meta
-    property="og:description"
-    content="Docente & Investigador Facultad de Postgrado - UNITEC | Minería de Datos, Data Science & GIS | +30 años de Liderazgo Estratégico."
-  >
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://jrcjra.github.io">
-  <meta name="theme-color" content="#0F172A">
-  <link rel="canonical" href="https://jrcjra.github.io">
-  <link
-    rel="icon"
-    type="image/svg+xml"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='6' fill='%230F172A'/%3E%3Crect x='5' y='5' width='54' height='54' rx='3' fill='none' stroke='%23C5A059' stroke-width='1.75'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Georgia,serif' font-size='24' font-weight='600' fill='%23C5A059' letter-spacing='1'%3ERR%3C/text%3E%3C/svg%3E"
-  >
-
+  <title>Jesús Ricardo Rodríguez Rivera | Docente &amp; Investigador</title>
+  <meta name="description" content="Jesús Ricardo Rodríguez Rivera — Docente &amp; Investigador. Minería de Datos | Data Science &amp; GIS | 30+ años de Liderazgo Estratégico. Tegucigalpa, Honduras.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
-    rel="stylesheet"
-  >
-  <link rel="stylesheet" href="./styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --surface: #F7F9FC;
+      --navy: #0B1F3A;
+      --navy-mid: #16325C;
+      --navy-soft: #2B4C7E;
+      --text: #10243E;
+      --muted: #4A5D78;
+      --border: #D6DFEB;
+      --badge-bg: #EEF3F9;
+      --radius: 8px;
+      --max: 1140px;
+      --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --font-serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    a {
+      color: var(--navy-mid);
+      text-decoration: none;
+      transition: color 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    a:hover {
+      color: var(--navy);
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--navy);
+      color: #FFFFFF;
+      padding: 0.6rem 1rem;
+      z-index: 1000;
+    }
+    .skip-link:focus {
+      left: 1rem;
+      top: 1rem;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 70px;
+      gap: 1.25rem;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-weight: 700;
+      font-size: 1.02rem;
+      color: var(--navy);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-role {
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--navy-soft);
+      letter-spacing: 0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 1.25rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--navy-mid);
+      padding: 0.25rem 0;
+      border-bottom: 2px solid transparent;
+      white-space: nowrap;
+    }
+
+    .nav-links a:hover {
+      color: var(--navy);
+      border-bottom-color: var(--navy);
+    }
+
+    .nav-toggle {
+      display: none;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      color: var(--navy);
+      border-radius: 6px;
+      padding: 0.45rem 0.75rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 4.5rem 0 3.75rem;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .role-badge {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--navy);
+      border-left: 3px solid var(--navy);
+      padding-left: 0.7rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(2.05rem, 4vw, 3.05rem);
+      font-weight: 700;
+      line-height: 1.12;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+      margin-bottom: 0.9rem;
+    }
+
+    .hero-subtitle {
+      font-size: 1.02rem;
+      font-weight: 600;
+      color: var(--navy-soft);
+      margin-bottom: 1rem;
+    }
+
+    .hero-bio {
+      font-size: 0.97rem;
+      color: var(--muted);
+      max-width: 62ch;
+      margin-bottom: 1.75rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.7rem 1.25rem;
+      border-radius: 6px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid var(--navy);
+      font-family: var(--font-sans);
+    }
+
+    .btn-primary {
+      background: var(--navy);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background: var(--navy-mid);
+      color: #FFFFFF;
+    }
+
+    .btn-outline {
+      background: #FFFFFF;
+      color: var(--navy);
+    }
+
+    .btn-outline:hover {
+      background: var(--surface);
+      color: var(--navy);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem 2.25rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.88rem;
+    }
+
+    .hero-meta-item span {
+      display: block;
+      font-size: 0.71rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 0.15rem;
+    }
+
+    .hero-meta-item strong {
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    /* Hero KPI Panel */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    .kpi-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--navy);
+      border-radius: 0 0 var(--radius) var(--radius);
+      padding: 1.3rem 1.15rem;
+    }
+
+    .kpi-value {
+      font-family: var(--font-serif);
+      font-size: 1.95rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.1;
+      margin-bottom: 0.3rem;
+    }
+
+    .kpi-label {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--navy-mid);
+      margin-bottom: 0.28rem;
+      line-height: 1.28;
+    }
+
+    .kpi-desc {
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    /* Sections */
+    .section {
+      padding: 4.25rem 0;
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+    }
+
+    .section-header {
+      margin-bottom: 2.1rem;
+    }
+
+    .section-eyebrow {
+      display: block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--navy-soft);
+      margin-bottom: 0.45rem;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(1.6rem, 2.8vw, 2.15rem);
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.2;
+      letter-spacing: -0.015em;
+      margin-bottom: 0.6rem;
+    }
+
+    .section-lead {
+      font-size: 0.96rem;
+      color: var(--muted);
+      max-width: 70ch;
+    }
+
+    /* Filter tabs */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.85rem;
+    }
+
+    .filter-btn {
+      background: #FFFFFF;
+      color: var(--navy-mid);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.44rem 0.95rem;
+      font-size: 0.83rem;
+      font-weight: 600;
+      font-family: var(--font-sans);
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--navy);
+      color: var(--navy);
+    }
+
+    .filter-btn.active {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #FFFFFF;
+    }
+
+    /* Experience */
+    .exp-list {
+      display: grid;
+      gap: 1.45rem;
+    }
+
+    .exp-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--navy);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 1.65rem;
+    }
+
+    .exp-card.hidden {
+      display: none;
+    }
+
+    .exp-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .exp-period {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--navy-soft);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .exp-tag {
+      display: inline-block;
+      font-size: 0.71rem;
+      font-weight: 700;
+      color: var(--navy);
+      background: var(--badge-bg);
+      border: 1px solid var(--border);
+      padding: 0.18rem 0.58rem;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .exp-role {
+      font-family: var(--font-serif);
+      font-size: 1.24rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 0.15rem;
+    }
+
+    .exp-org {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--navy-soft);
+      margin-bottom: 0.85rem;
+    }
+
+    .exp-metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 0.7rem;
+      margin-bottom: 1.05rem;
+    }
+
+    .metric-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.68rem 0.85rem;
+    }
+
+    .metric-num {
+      display: block;
+      font-size: 1.12rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.2;
+      margin-bottom: 0.14rem;
+    }
+
+    .metric-lbl {
+      display: block;
+      font-size: 0.76rem;
+      color: var(--muted);
+      line-height: 1.3;
+    }
+
+    .exp-bullets {
+      list-style: none;
+      display: grid;
+      gap: 0.42rem;
+      font-size: 0.9rem;
+      color: var(--text);
+    }
+
+    .exp-bullets li {
+      position: relative;
+      padding-left: 1.15rem;
+    }
+
+    .exp-bullets li::before {
+      content: "▪";
+      position: absolute;
+      left: 0;
+      color: var(--navy);
+    }
+
+    .exp-bullets strong {
+      color: var(--navy);
+    }
+
+    /* Publications */
+    .pub-summary {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.9rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .pub-stat {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--navy);
+      border-radius: 0 0 var(--radius) var(--radius);
+      padding: 1rem 1.15rem;
+    }
+
+    .pub-stat strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 1.65rem;
+      color: var(--navy);
+      line-height: 1.1;
+      margin-bottom: 0.2rem;
+    }
+
+    .pub-stat span {
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-weight: 500;
+    }
+
+    .pub-list {
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    .pub-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.5rem;
+    }
+
+    .pub-card.hidden {
+      display: none;
+    }
+
+    .pub-badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .pub-year {
+      background: var(--navy);
+      color: #FFFFFF;
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 0.2rem 0.55rem;
+      border-radius: 4px;
+    }
+
+    .pub-type {
+      background: var(--badge-bg);
+      color: var(--navy);
+      border: 1px solid var(--border);
+      font-size: 0.73rem;
+      font-weight: 600;
+      padding: 0.18rem 0.55rem;
+      border-radius: 4px;
+    }
+
+    .pub-title {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.32;
+      margin-bottom: 0.28rem;
+    }
+
+    .pub-title-alt {
+      font-size: 0.86rem;
+      color: var(--muted);
+      font-style: italic;
+      margin-bottom: 0.4rem;
+    }
+
+    .pub-authors {
+      font-size: 0.88rem;
+      color: var(--navy-mid);
+      font-weight: 600;
+      margin-bottom: 0.2rem;
+    }
+
+    .pub-venue {
+      font-size: 0.87rem;
+      color: var(--muted);
+      margin-bottom: 0.85rem;
+    }
+
+    .pub-findings {
+      background: var(--surface);
+      border-left: 3px solid var(--navy-soft);
+      padding: 0.65rem 0.9rem;
+      font-size: 0.84rem;
+      color: var(--text);
+      margin-bottom: 0.95rem;
+      border-radius: 0 4px 4px 0;
+    }
+
+    .pub-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 0.65rem 1.25rem;
+      padding: 0.82rem 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      font-size: 0.82rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .pub-meta-item strong {
+      display: block;
+      font-size: 0.69rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 0.1rem;
+    }
+
+    .pub-meta-item span,
+    .pub-meta-item a {
+      color: var(--navy);
+      font-weight: 600;
+      word-break: break-word;
+    }
+
+    .pub-meta-item a {
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .pub-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .btn-sm {
+      padding: 0.42rem 0.85rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+      background: #FFFFFF;
+      color: var(--navy);
+      cursor: pointer;
+      font-family: var(--font-sans);
+    }
+
+    .btn-sm:hover {
+      border-color: var(--navy);
+      background: var(--surface);
+    }
+
+    .btn-sm-navy {
+      background: var(--navy);
+      color: #FFFFFF;
+      border-color: var(--navy);
+    }
+
+    .btn-sm-navy:hover {
+      background: var(--navy-mid);
+      color: #FFFFFF;
+    }
+
+    /* Coauthored national publications compact grid */
+    .national-block {
+      margin-top: 1.5rem;
+    }
+    .national-block.hidden {
+      display: none;
+    }
+    .national-title {
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 0.9rem;
+      padding-bottom: 0.45rem;
+      border-bottom: 2px solid var(--navy);
+    }
+    .national-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 0.9rem;
+    }
+    .nat-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--navy-soft);
+      border-radius: 0 6px 6px 0;
+      padding: 0.95rem 1.05rem;
+    }
+    .nat-year {
+      font-size: 0.72rem;
+      font-weight: 700;
+      color: var(--navy-soft);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 0.2rem;
+    }
+    .nat-name {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.32;
+      margin-bottom: 0.2rem;
+    }
+    .nat-role {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    /* Certifications */
+    .cert-overview {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.4rem 1.5rem;
+      margin-bottom: 1.5rem;
+      display: grid;
+      gap: 0.85rem;
+    }
+
+    .cert-bar-row {
+      display: grid;
+      grid-template-columns: 310px 1fr 48px;
+      align-items: center;
+      gap: 1rem;
+      font-size: 0.85rem;
+    }
+
+    .cert-bar-label {
+      font-weight: 600;
+      color: var(--navy);
+    }
+
+    .cert-bar-track {
+      height: 11px;
+      background: #E2EAF4;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .cert-bar-fill {
+      height: 100%;
+      background: var(--navy);
+      border-radius: 999px;
+    }
+
+    .cert-bar-count {
+      text-align: right;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .cert-controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .cert-controls .filter-bar {
+      margin-bottom: 0;
+    }
+
+    .cert-search {
+      width: 100%;
+      max-width: 280px;
+      padding: 0.5rem 0.85rem;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      color: var(--navy);
+      background: #FFFFFF;
+    }
+
+    .cert-search:focus {
+      outline: none;
+      border-color: var(--navy);
+    }
+
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .cert-area {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--navy);
+      border-radius: 0 0 var(--radius) var(--radius);
+      padding: 1.35rem;
+    }
+
+    .cert-area.hidden {
+      display: none;
+    }
+
+    .cert-area-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.75rem;
+      margin-bottom: 0.95rem;
+      padding-bottom: 0.7rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .cert-area-title {
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.25;
+    }
+
+    .cert-area-count {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--navy);
+      background: var(--badge-bg);
+      border: 1px solid var(--border);
+      padding: 0.16rem 0.55rem;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .cert-list {
+      list-style: none;
+      display: grid;
+      gap: 0.62rem;
+    }
+
+    .cert-item {
+      padding-bottom: 0.58rem;
+      border-bottom: 1px dashed #E2E9F2;
+    }
+
+    .cert-item.hidden {
+      display: none;
+    }
+
+    .cert-item:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .cert-name {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--navy);
+      line-height: 1.3;
+    }
+
+    .cert-meta {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin-top: 0.1rem;
+    }
+
+    /* Education */
+    .edu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.15rem;
+    }
+
+    .edu-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--navy);
+      border-radius: 0 0 var(--radius) var(--radius);
+      padding: 1.35rem;
+    }
+
+    .edu-year {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--navy-soft);
+      margin-bottom: 0.3rem;
+    }
+
+    .edu-degree {
+      font-family: var(--font-serif);
+      font-size: 1.07rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 0.25rem;
+      line-height: 1.3;
+    }
+
+    .edu-inst {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 0.5rem;
+    }
+
+    .edu-honor {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: var(--navy);
+      background: var(--badge-bg);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 0.18rem 0.55rem;
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.15rem;
+    }
+
+    .contact-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--navy);
+      border-radius: 0 0 var(--radius) var(--radius);
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.9rem;
+    }
+
+    .contact-label {
+      font-size: 0.73rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      margin-bottom: 0.25rem;
+    }
+
+    .contact-value {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--navy);
+      word-break: break-word;
+    }
+
+    .contact-note {
+      font-size: 0.83rem;
+      color: var(--muted);
+      margin-top: 0.25rem;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    /* Footer */
+    .site-footer {
+      padding: 2rem 0;
+      background: #FFFFFF;
+      color: var(--muted);
+      font-size: 0.84rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .footer-inner a {
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      background: var(--navy);
+      color: #FFFFFF;
+      padding: 0.7rem 1.1rem;
+      border-radius: 6px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 200;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 2.25rem;
+      }
+      .cert-bar-row {
+        grid-template-columns: 1fr 48px;
+      }
+      .cert-bar-label {
+        grid-column: 1 / -1;
+      }
+      .cert-search {
+        max-width: 100%;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .nav-toggle {
+        display: inline-block;
+      }
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background: #FFFFFF;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1rem 1.5rem;
+        gap: 0.75rem;
+      }
+      .nav-links.open {
+        display: flex;
+      }
+      .brand-name {
+        font-size: 0.94rem;
+      }
+      .kpi-grid,
+      .cert-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 <body>
-  <a href="#contenido-principal" class="skip-link visually-hidden" data-i18n="skipLink">
-    Saltar al contenido principal
-  </a>
+  <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
 
-  <!-- Navbar fija y sobria -->
-  <header class="site-header" id="site-header">
+  <header class="site-header">
     <div class="container header-inner">
-      <a class="site-brand" href="#inicio" aria-label="Jesús Ricardo Rodríguez Rivera — Inicio" data-i18n-aria="brandAria">
-        <span class="brand-monogram" aria-hidden="true">RR</span>
-        <span class="brand-text">
-          <span class="brand-name brand-name-full">Jesús R. Rodríguez R.</span>
-          <span class="brand-name brand-name-short" aria-hidden="true">R. Rodríguez</span>
-          <span class="brand-role" data-i18n="brandRole">UNITEC · Data Science · GIS</span>
-        </span>
+      <a class="brand" href="#inicio">
+        <span class="brand-name">Jesús Ricardo Rodríguez Rivera</span>
+        <span class="brand-role">Docente &amp; Investigador</span>
       </a>
-
-      <nav class="site-nav" aria-label="Navegación principal" data-i18n-aria="navAria">
-        <button
-          class="menu-button"
-          type="button"
-          popovertarget="site-menu"
-          popovertargetaction="toggle"
-          aria-controls="site-menu"
-          aria-expanded="false"
-          aria-label="Abrir menú"
-          data-i18n-aria="menuAria"
-        >
-          <svg class="icon-menu" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
-            <line x1="4" y1="7" x2="20" y2="7"></line>
-            <line x1="4" y1="12" x2="20" y2="12"></line>
-            <line x1="4" y1="17" x2="20" y2="17"></line>
-          </svg>
-          <span data-i18n="menuLabel">Menú</span>
-        </button>
-
-        <ul id="site-menu" class="site-menu" popover="auto">
-          <li><a href="#impacto" data-i18n="navImpact">Impacto</a></li>
-          <li><a href="#experiencia" data-i18n="navExperience">Experiencia</a></li>
-          <li><a href="#educacion" data-i18n="navEducation">Educación</a></li>
-          <li><a href="#publicaciones" data-i18n="navPublications">Publicaciones</a></li>
-          <li><a href="#certificaciones" data-i18n="navCertifications">Certificaciones</a></li>
-          <li><a href="#contacto" data-i18n="navContact">Contacto</a></li>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">Menú</button>
+      <nav aria-label="Navegación principal">
+        <ul class="nav-links" id="navMenu">
+          <li><a href="#experiencia">Experiencia</a></li>
+          <li><a href="#publicaciones">Publicaciones</a></li>
+          <li><a href="#certificaciones">Certificaciones</a></li>
+          <li><a href="#educacion">Educación</a></li>
+          <li><a href="#contacto">Contacto</a></li>
         </ul>
       </nav>
-
-      <div class="lang-switch" role="group" aria-label="Selector de idioma" data-i18n-aria="langGroupAria">
-        <button type="button" class="lang-btn" data-lang="es" aria-pressed="true">ES</button>
-        <span class="lang-divider" aria-hidden="true">/</span>
-        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
-      </div>
     </div>
   </header>
 
   <main id="contenido-principal">
-    <!-- Hero / Above the Fold -->
-    <section id="inicio" class="hero" tabindex="-1">
+    <!-- Hero -->
+    <section class="hero" id="inicio">
       <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="editorial-kicker">
-            <span class="kicker-rule" aria-hidden="true"></span>
-            <p data-i18n="heroKicker">Docente &amp; Investigador · Facultad de Postgrado — UNITEC</p>
-          </div>
-
-          <h1 class="hero-title">Jesús Ricardo Rodríguez Rivera</h1>
-
-          <p class="hero-subtitle" data-i18n="heroSubtitle">
-            Minería de Datos, Data Science &amp; GIS · +30 años de Liderazgo Estratégico
+        <div>
+          <span class="role-badge">Docente &amp; Investigador</span>
+          <h1>Jesús Ricardo Rodríguez Rivera</h1>
+          <p class="hero-subtitle">Minería de Datos | Data Science &amp; GIS | 30+ años de Liderazgo Estratégico</p>
+          <p class="hero-bio">
+            Estratega Senior, docente de postgrado e investigador con más de tres décadas de trayectoria en la dirección de sistemas de información, modelado cuantitativo y analítica aplicada. Especialista en transformar datos complejos en activos estratégicos de decisión y gobernanza: desde la concepción del Sistema Nacional de Información Ambiental (SINIA) hasta la modernización digital con un impacto superior al +45% en recaudación y eficiencia operativa.
           </p>
-
-          <p class="hero-lead" data-i18n="heroLead">
-            Estratega Senior, docente de postgrado e investigador con más de tres décadas de trayectoria en dirección de sistemas de información, modelado cuantitativo y analítica aplicada. Especialista en transformar datos complejos en activos estratégicos de decisión y gobernanza: desde la concepción del Sistema Nacional de Información Ambiental (SINIA) hasta la modernización digital con un impacto superior al +45% en recaudación y eficiencia operativa.
-          </p>
-
           <div class="hero-actions">
-            <a href="#experiencia" class="btn btn-primary">
-              <span data-i18n="ctaExperience">Ver Trayectoria</span>
-              <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <line x1="4" y1="10" x2="16" y2="10"></line>
-                <polyline points="11 5 16 10 11 15"></polyline>
-              </svg>
-            </a>
-            <a href="#contacto" class="btn btn-secondary" data-i18n="ctaContact">Contactar</a>
-            <button type="button" class="btn btn-ghost" data-print-cv>
-              <svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M10 3v10"></path>
-                <path d="m6 9 4 4 4-4"></path>
-                <path d="M4 17h12"></path>
-              </svg>
-              <span data-i18n="ctaPrintCv">Descargar CV (PDF)</span>
-            </button>
+            <a class="btn btn-primary" href="#publicaciones">Ver Publicaciones</a>
+            <a class="btn btn-outline" href="#experiencia">Ver Trayectoria</a>
+            <a class="btn btn-outline" href="#contacto">Contacto</a>
           </div>
-
-          <dl class="hero-meta">
-            <div class="meta-item">
-              <dt data-i18n="metaLocationLabel">Ubicación</dt>
-              <dd>Tegucigalpa, Honduras</dd>
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <span>Ubicación</span>
+              <strong>Tegucigalpa, Honduras</strong>
             </div>
-            <div class="meta-item">
-              <dt data-i18n="metaLangLabel">Idiomas</dt>
-              <dd data-i18n="metaLangValue">Español (Nativo) · Inglés (C1/C2)</dd>
+            <div class="hero-meta-item">
+              <span>Idiomas</span>
+              <strong>Español (Nativo) · Inglés (C1/C2)</strong>
             </div>
-            <div class="meta-item">
-              <dt data-i18n="metaEmailLabel">Correo</dt>
-              <dd><a href="mailto:jrivera.hn@gmail.com">jrivera.hn@gmail.com</a></dd>
-            </div>
-          </dl>
+          </div>
         </div>
 
-        <!-- Marco editorial con textura cartográfica/topográfica y espacio para retrato -->
-        <aside class="hero-visual" aria-label="Ficha ejecutiva de Jesús Ricardo Rodríguez Rivera" data-i18n-aria="portraitAria">
-          <div class="portrait-frame">
-            <div class="portrait-canvas">
-              <img
-                class="portrait-bg"
-                src="./assets/hero-editorial-texture.jpg"
-                alt=""
-                width="864"
-                height="1152"
-                decoding="async"
-                fetchpriority="high"
-              >
-              <!--
-                Para mostrar su fotografía profesional, guarde el archivo en ./assets/portrait.jpg
-                y descomente la etiqueta siguiente:
-                <img class="portrait-photo" src="./assets/portrait.jpg" alt="Jesús Ricardo Rodríguez Rivera" width="864" height="1152">
-              -->
-              <div class="portrait-inner-border" aria-hidden="true"></div>
-              <div class="portrait-monogram-overlay">
-                <span class="monogram-crest" aria-hidden="true">RR</span>
-                <p class="monogram-caption">PhD (c) · M.Sc. ×3</p>
-                <p class="monogram-subcaption" data-i18n="portraitSubcaption">
-                  Facultad de Postgrado · UNITEC<br>Tegucigalpa, Honduras
-                </p>
-              </div>
-              <div class="portrait-footer">
-                <span class="portrait-name">jrivera.hn@gmail.com</span>
-                <span class="portrait-coords">14.0723° N · 87.1921° W</span>
-              </div>
-            </div>
-          </div>
-        </aside>
+        <div class="kpi-grid" aria-label="KPIs de impacto">
+          <article class="kpi-card">
+            <div class="kpi-value">+30</div>
+            <div class="kpi-label">Años de trayectoria</div>
+            <div class="kpi-desc">Dirección de TI, SIG, investigación y docencia de postgrado.</div>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-value">+45%</div>
+            <div class="kpi-label">Recaudación auditada</div>
+            <div class="kpi-desc">Sistema Nacional de Boletería Digital implementado en el IHAH.</div>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-value">-30%</div>
+            <div class="kpi-label">Downtime operativo</div>
+            <div class="kpi-desc">45 municipalidades unificadas y +40% de eficiencia binacional (MUGOLFO).</div>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-value">60+</div>
+            <div class="kpi-label">KPIs ambientales integrados</div>
+            <div class="kpi-desc">Plataforma SINIA conectada a GEOSS y SERVIR; base de GEO Honduras 2005.</div>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-value">18</div>
+            <div class="kpi-label">Publicaciones registradas</div>
+            <div class="kpi-desc">3 indexadas 2026 (DOI/ISSN/ISBN), 4 revistas, 2 estudios y 9 coautorías nacionales.</div>
+          </article>
+          <article class="kpi-card">
+            <div class="kpi-value">66</div>
+            <div class="kpi-label">Certificaciones y cursos</div>
+            <div class="kpi-desc">Formación continua en SIG, Data Science, IA, riesgos y docencia.</div>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- KPI Cards de Impacto -->
-    <section id="impacto" class="kpi-band" tabindex="-1" aria-labelledby="impact-heading">
+    <!-- Experiencia -->
+    <section class="section" id="experiencia">
       <div class="container">
-        <h2 id="impact-heading" class="visually-hidden" data-i18n="kpiHeading">Indicadores clave de impacto</h2>
-        <ul class="kpi-grid">
-          <li class="kpi-item reveal">
-            <span class="kpi-figure" data-counter-target="30" data-counter-prefix="+">+30</span>
-            <h3 class="kpi-label" data-i18n="kpi1Label">Años de liderazgo estratégico</h3>
-            <p class="kpi-detail" data-i18n="kpi1Detail">Dirección ejecutiva en tecnologías de información, GIS y analítica aplicada.</p>
-          </li>
-          <li class="kpi-item reveal">
-            <span class="kpi-figure" data-counter-target="45" data-counter-prefix="+" data-counter-suffix="%">+45%</span>
-            <h3 class="kpi-label" data-i18n="kpi2Label">Ingresos propios auditados</h3>
-            <p class="kpi-detail" data-i18n="kpi2Detail">Sistema Nacional de Boletería Digital desarrollado e implementado en el IHAH.</p>
-          </li>
-          <li class="kpi-item reveal">
-            <span class="kpi-figure" data-counter-target="30" data-counter-prefix="-" data-counter-suffix="%">-30%</span>
-            <h3 class="kpi-label" data-i18n="kpi3Label">Downtime operativo · 45 municipios</h3>
-            <p class="kpi-detail" data-i18n="kpi3Detail">Federación catastral y +40% de eficiencia binacional lograda en MUGOLFO.</p>
-          </li>
-          <li class="kpi-item reveal">
-            <span class="kpi-figure" data-counter-target="60" data-counter-suffix="+">60+</span>
-            <h3 class="kpi-label" data-i18n="kpi4Label">KPIs ambientales integrados</h3>
-            <p class="kpi-detail" data-i18n="kpi4Detail">Conectados a redes globales mediante SINIA, GEOSS y SERVIR.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Experiencia Profesional con Filtros Interactivos -->
-    <section id="experiencia" class="experience-section" tabindex="-1" aria-labelledby="experience-heading">
-      <div class="container">
-        <header class="section-header reveal">
-          <p class="section-eyebrow" data-i18n="expEyebrow">Trayectoria Profesional</p>
-          <h2 id="experience-heading" class="section-title" data-i18n="expTitle">
-            Experiencia en Academia, Gobierno, TI y Cooperación Internacional
-          </h2>
-          <p class="section-intro" data-i18n="expIntro">
-            Filtre los cargos y consultorías clave por eje de especialización para explorar el alcance e impacto verificable de cada iniciativa.
-          </p>
-        </header>
-
-        <div class="filter-bar reveal" role="group" aria-label="Filtrar experiencia profesional" data-i18n-aria="filterAria">
-          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true" data-i18n="filterAll">
-            Todas
-          </button>
-          <button type="button" class="filter-btn" data-filter="academia" aria-pressed="false" data-i18n="filterAcademia">
-            Academia
-          </button>
-          <button type="button" class="filter-btn" data-filter="gobierno" aria-pressed="false" data-i18n="filterGov">
-            Dirección TI &amp; Gobierno
-          </button>
-          <button type="button" class="filter-btn" data-filter="gis" aria-pressed="false" data-i18n="filterGis">
-            GIS &amp; Cooperación
-          </button>
+        <div class="section-header">
+          <span class="section-eyebrow">Trayectoria Profesional</span>
+          <h2 class="section-title">Experiencia con Métricas de Logros</h2>
+          <p class="section-lead">Resultados cuantitativos y responsabilidades principales en docencia, investigación, consultoría, gobierno y cooperación internacional.</p>
         </div>
 
-        <ol class="experience-list" id="experience-list">
+        <div class="filter-bar" role="tablist" aria-label="Filtrar experiencia">
+          <button class="filter-btn active" type="button" data-filter-group="exp" data-filter="all">Todas (8)</button>
+          <button class="filter-btn" type="button" data-filter-group="exp" data-filter="academia">Academia</button>
+          <button class="filter-btn" type="button" data-filter-group="exp" data-filter="gobierno">Dirección TI &amp; Gobierno</button>
+          <button class="filter-btn" type="button" data-filter-group="exp" data-filter="gis">GIS &amp; Cooperación</button>
+        </div>
+
+        <div class="exp-list" id="expList">
           <!-- UNITEC -->
-          <li class="exp-card reveal" data-categories="academia">
-            <div class="exp-meta">
-              <span class="exp-period" data-i18n="exp1Period">2024 – Actualidad</span>
-              <span class="exp-org">UNITEC — Facultad de Postgrado</span>
-              <span class="exp-category-tag" data-i18n="tagAcademia">Academia</span>
+          <article class="exp-card" data-category="academia">
+            <div class="exp-top">
+              <span class="exp-period">2024 – Actualidad</span>
+              <span class="exp-tag">Academia</span>
             </div>
-            <div class="exp-body">
-              <h3 class="exp-role" data-i18n="exp1Role">Docente de Postgrado e Investigador</h3>
-              <p class="exp-desc" data-i18n="exp1Desc">
-                Cátedras de maestría (Metodologías de Investigación Aplicada, Analítica y Gestión de Datos, Trabajo Final de Graduación, Técnicas de Recolección y Sistematización de Variables Socioeconómicas), tutoría de tesis y uso de IA aplicada al análisis cuantitativo.
-              </p>
-              <p class="exp-secondary" data-i18n="exp1Sub">
-                <strong>Consultoría paralela:</strong> Consultor CCIC / INFOP y otras organizaciones (Jul 2019 – Actualidad).
-              </p>
+            <h3 class="exp-role">Docente de Postgrado e Investigador</h3>
+            <p class="exp-org">UNITEC — Facultad de Postgrado · Tegucigalpa</p>
+            <div class="exp-metrics">
+              <div class="metric-box">
+                <span class="metric-num">4+</span>
+                <span class="metric-lbl">Asignaturas de maestría</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">3</span>
+                <span class="metric-lbl">Artículos indexados publicados en 2026</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">1</span>
+                <span class="metric-lbl">Documento doctoral en Economía (BCH, 2025)</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">9</span>
+                <span class="metric-lbl">Formaciones recientes en docencia, IA y ética (2019–2025)</span>
+              </div>
             </div>
-          </li>
+            <ul class="exp-bullets">
+              <li><strong>Cátedra de Postgrado:</strong> Docencia en Metodologías de Investigación Aplicada, Analítica y Gestión de Datos, Trabajo Final de Graduación y Técnicas de Recolección y Sistematización de Variables Socioeconómicas.</li>
+              <li><strong>Dirección Científica y Metodológica:</strong> Asesoría, tutoría y revisión metodológica de tesis de maestría y proyectos de grado con estándares de reproducibilidad, modelado empírico y ética de datos.</li>
+              <li><strong>Innovación Pedagógica:</strong> Uso de analítica avanzada, programación estadística e inteligencia artificial en el análisis cuantitativo en educación superior.</li>
+            </ul>
+          </article>
 
-          <!-- Secretaría de Planificación Estratégica -->
-          <li class="exp-card reveal" data-categories="gobierno gis">
-            <div class="exp-meta">
+          <!-- Consultor CCIC / INFOP -->
+          <article class="exp-card" data-category="academia gobierno">
+            <div class="exp-top">
+              <span class="exp-period">Jul 2019 – Actualidad</span>
+              <span class="exp-tag">Consultoría en TICs</span>
+            </div>
+            <h3 class="exp-role">Consultor en TICs, Analítica y Formación Especializada</h3>
+            <p class="exp-org">CCIC · INFOP · Organizaciones públicas y privadas · Tegucigalpa</p>
+            <div class="exp-metrics">
+              <div class="metric-box">
+                <span class="metric-num">7+ años</span>
+                <span class="metric-lbl">Consultoría continua (desde jul. 2019)</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">2+</span>
+                <span class="metric-lbl">CCIC, INFOP y otras organizaciones</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">100%</span>
+                <span class="metric-lbl">Enfoque aplicado en datos, BI y reproducibilidad</span>
+              </div>
+            </div>
+            <ul class="exp-bullets">
+              <li>Diseño de cursos y capacitación técnica, asesoría metodológica en analítica de datos, tableros de gestión e implementación de soluciones tecnológicas para la toma de decisiones.</li>
+            </ul>
+          </article>
+
+          <!-- SPE -->
+          <article class="exp-card" data-category="gobierno gis">
+            <div class="exp-top">
               <span class="exp-period">2023 – 2026</span>
-              <span class="exp-org">Secretaría de Planificación Estratégica</span>
-              <span class="exp-category-tag" data-i18n="tagGovGis">Gobierno · GIS</span>
+              <span class="exp-tag">Gobierno · Ordenamiento Territorial</span>
             </div>
-            <div class="exp-body">
-              <h3 class="exp-role" data-i18n="exp2Role">Especialista en Ordenamiento Territorial I</h3>
-              <p class="exp-desc" data-i18n="exp2Desc">
-                Modelado de variables socioeconómicas y espaciales para políticas públicas y estandarización cuantitativa de bases de datos territoriales.
-              </p>
+            <h3 class="exp-role">Especialista en Ordenamiento Territorial I</h3>
+            <p class="exp-org">Secretaría de Planificación Estratégica (SPE)</p>
+            <div class="exp-metrics">
+              <div class="metric-box">
+                <span class="metric-num">3 años</span>
+                <span class="metric-lbl">Modelado para planificación e inversión pública</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">100%</span>
+                <span class="metric-lbl">Control de calidad y homogeneización territorial</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">Nacional</span>
+                <span class="metric-lbl">Alcance en indicadores oficiales del Estado</span>
+              </div>
             </div>
-          </li>
+            <ul class="exp-bullets">
+              <li><strong>Análisis de Datos para Políticas Públicas:</strong> Modelado de variables socioeconómicas y espaciales para la formulación, seguimiento y evaluación de planes de desarrollo e inversión pública nacional.</li>
+              <li><strong>Estandarización Cuantitativa:</strong> Homogeneización y control de calidad de bases de datos territoriales y sistemas de información geográfica para el monitoreo de indicadores del Estado.</li>
+            </ul>
+          </article>
 
           <!-- MUGOLFO -->
-          <li class="exp-card reveal" data-categories="gobierno gis">
-            <div class="exp-meta">
+          <article class="exp-card" data-category="gobierno gis">
+            <div class="exp-top">
               <span class="exp-period">2017 – 2022</span>
-              <span class="exp-org">MUGOLFO</span>
-              <span class="exp-category-tag" data-i18n="tagGovGis">Dirección TI · GIS</span>
+              <span class="exp-tag">Dirección TI · GIS</span>
             </div>
-            <div class="exp-body">
-              <h3 class="exp-role" data-i18n="exp3Role">Consultor Senior en Gestión de TI &amp; SIG</h3>
-              <p class="exp-desc" data-i18n="exp3Desc">
-                Reducción del 30% en downtime operativo, federación de catastros y datos espaciales de 45 municipalidades (+40% eficiencia binacional) y rol como Punto Focal del International Charter para emergencias satelitales.
-              </p>
-              <ul class="exp-highlights">
-                <li data-i18n="exp3H1">-30% downtime operativo</li>
-                <li data-i18n="exp3H2">45 municipalidades unificadas</li>
-                <li data-i18n="exp3H3">+40% eficiencia binacional</li>
-                <li data-i18n="exp3H4">International Charter</li>
-              </ul>
+            <h3 class="exp-role">Consultor Senior en Gestión de TI &amp; SIG</h3>
+            <p class="exp-org">MUGOLFO · Golfo de Fonseca</p>
+            <div class="exp-metrics">
+              <div class="metric-box">
+                <span class="metric-num">-30%</span>
+                <span class="metric-lbl">Reducción de downtime operativo</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">45</span>
+                <span class="metric-lbl">Municipalidades con catastros unificados</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">+40%</span>
+                <span class="metric-lbl">Incremento en eficiencia binacional</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">Focal</span>
+                <span class="metric-lbl">Punto Focal — International Charter</span>
+              </div>
             </div>
-          </li>
+            <ul class="exp-bullets">
+              <li><strong>Optimización Operativa (-30% Downtime):</strong> Reingeniería de redes y servidores, reduciendo la inactividad en 30% y recuperando horas productivas críticas.</li>
+              <li><strong>Federación de Datos:</strong> Unificación de catastros y datos espaciales de 45 municipalidades en base regional única, elevando la eficiencia binacional en 40%.</li>
+              <li><strong>Gestión de Emergencias:</strong> Activación y coordinación de protocolos satelitales globales de mapeo de daños como Punto Focal del International Charter.</li>
+            </ul>
+          </article>
 
           <!-- USAID -->
-          <li class="exp-card reveal" data-categories="gis">
-            <div class="exp-meta">
+          <article class="exp-card" data-category="gis">
+            <div class="exp-top">
               <span class="exp-period">Feb 2016 – Nov 2016</span>
-              <span class="exp-org">USAID</span>
-              <span class="exp-category-tag" data-i18n="tagGis">GIS &amp; Cooperación</span>
+              <span class="exp-tag">GIS &amp; Cooperación</span>
             </div>
-            <div class="exp-body">
-              <h3 class="exp-role" data-i18n="exp4Role">Especialista en Asistencia para el Desarrollo &amp; GIS</h3>
-              <p class="exp-desc" data-i18n="exp4Desc">
-                Análisis geoestadístico en programas DO1 y DO2, 100% cumplimiento de metadatos internacionales y establecimiento del benchmark para el premio GIS Post Award.
-              </p>
-              <ul class="exp-highlights">
-                <li data-i18n="exp4H1">Programas DO1 y DO2</li>
-                <li data-i18n="exp4H2">100% metadatos internacionales</li>
-                <li>GIS Post Award Benchmark</li>
-              </ul>
+            <h3 class="exp-role">Especialista en Asistencia para el Desarrollo &amp; GIS</h3>
+            <p class="exp-org">USAID — Agencia de los Estados Unidos para el Desarrollo Internacional</p>
+            <div class="exp-metrics">
+              <div class="metric-box">
+                <span class="metric-num">100%</span>
+                <span class="metric-lbl">Cumplimiento de estándares internacionales de metadatos</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">2</span>
+                <span class="metric-lbl">Programas estratégicos focalizados (DO1 y DO2)</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">Benchmark</span>
+                <span class="metric-lbl">Base técnica del premio GIS Post Award</span>
+              </div>
             </div>
-          </li>
+            <ul class="exp-bullets">
+              <li><strong>Focalización de Precisión:</strong> Análisis geoestadístico para definir polígonos de intervención en programas DO1 y DO2 en zonas con indicadores críticos de pobreza.</li>
+              <li><strong>Normativa y Metadatos:</strong> Supervisión del 100% de cumplimiento de estándares internacionales de metadatos producidos por socios ejecutores.</li>
+              <li><strong>Innovación:</strong> Diseño técnico e institucionalización del benchmark para el premio GIS Post Award de la misión.</li>
+            </ul>
+          </article>
 
           <!-- IHAH -->
-          <li class="exp-card reveal" data-categories="gobierno">
-            <div class="exp-meta">
+          <article class="exp-card" data-category="gobierno">
+            <div class="exp-top">
               <span class="exp-period">2007 – 2016</span>
-              <span class="exp-org">IHAH</span>
-              <span class="exp-category-tag" data-i18n="tagGov">Dirección TI &amp; Gobierno</span>
+              <span class="exp-tag">Dirección TI &amp; Gobierno</span>
             </div>
-            <div class="exp-body">
-              <h3 class="exp-role" data-i18n="exp5Role">Jefe de la Unidad de Informática</h3>
-              <p class="exp-desc" data-i18n="exp5Desc">
-                Concepción e implementación del Sistema Nacional de Boletería Digital (+45% ingresos auditados) y despliegue de la primera VPN nacional conectando sede central con Parques Arqueológicos en tiempo real.
-              </p>
-              <ul class="exp-highlights">
-                <li data-i18n="exp5H1">+45% ingresos auditados</li>
-                <li data-i18n="exp5H2">Primera VPN nacional en tiempo real</li>
-              </ul>
+            <h3 class="exp-role">Jefe de la Unidad de Informática</h3>
+            <p class="exp-org">IHAH — Instituto Hondureño de Antropología e Historia</p>
+            <div class="exp-metrics">
+              <div class="metric-box">
+                <span class="metric-num">+45%</span>
+                <span class="metric-lbl">Aumento auditado en ingresos propios</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">1.ª VPN</span>
+                <span class="metric-lbl">Red nacional en tiempo real a parques arqueológicos</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">9 años</span>
+                <span class="metric-lbl">Dirección continua de la Unidad de Informática</span>
+              </div>
             </div>
-          </li>
+            <ul class="exp-bullets">
+              <li><strong>Impacto Financiero (+45% Ingresos):</strong> Diseño e implementación del primer Sistema Nacional de Boletería Digital, eliminando fugas fiscales manuales y logrando un aumento auditado del 45% en ingresos propios.</li>
+              <li><strong>Conectividad y Auditoría:</strong> Despliegue de la primera VPN nacional conectando sede central con Parques Arqueológicos remotos para fiscalización administrativa en tiempo real.</li>
+            </ul>
+          </article>
 
-          <!-- CCAD - SICA -->
-          <li class="exp-card reveal" data-categories="gis">
-            <div class="exp-meta">
-              <span class="exp-period" data-i18n="exp6Period">Abr 2013 – Oct 2013</span>
-              <span class="exp-org">CCAD – SICA</span>
-              <span class="exp-category-tag" data-i18n="tagGis">GIS &amp; Cooperación</span>
+          <!-- CCAD-SICA -->
+          <article class="exp-card" data-category="gis">
+            <div class="exp-top">
+              <span class="exp-period">Abr 2013 – Oct 2013</span>
+              <span class="exp-tag">GIS &amp; Cooperación</span>
             </div>
-            <div class="exp-body">
-              <h3 class="exp-role" data-i18n="exp6Role">Coordinador del Observatorio Ambiental Regional (OAR)</h3>
-              <p class="exp-desc" data-i18n="exp6Desc">
-                Estandarización de Indicadores Regionales de Pérdidas y Daños para los 8 gobiernos del bloque SICA y diseño del Blueprint lógico regional.
-              </p>
-              <ul class="exp-highlights">
-                <li data-i18n="exp6H1">8 gobiernos del bloque SICA</li>
-                <li data-i18n="exp6H2">Blueprint lógico regional</li>
-              </ul>
+            <h3 class="exp-role">Coordinador del Observatorio Ambiental Regional (OAR)</h3>
+            <p class="exp-org">CCAD – SICA — Comisión Centroamericana de Ambiente y Desarrollo</p>
+            <div class="exp-metrics">
+              <div class="metric-box">
+                <span class="metric-num">8 países</span>
+                <span class="metric-lbl">Gobiernos del bloque SICA estandarizados</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">1</span>
+                <span class="metric-lbl">Blueprint lógico regional de interoperabilidad</span>
+              </div>
             </div>
-          </li>
+            <ul class="exp-bullets">
+              <li><strong>Datos Regionales (8 Países):</strong> Consenso técnico para estandarizar los Indicadores Regionales de Pérdidas y Daños (Cambio Climático) para los 8 gobiernos del bloque SICA.</li>
+              <li><strong>Arquitectura Regional:</strong> Diseño del Blueprint lógico del Observatorio, unificando flujos de datos heterogéneos de múltiples ministerios en un tablero de mando coherente.</li>
+            </ul>
+          </article>
 
           <!-- SERNA -->
-          <li class="exp-card reveal" data-categories="gobierno gis">
-            <div class="exp-meta">
+          <article class="exp-card" data-category="gobierno gis">
+            <div class="exp-top">
               <span class="exp-period">1997 – 2006</span>
-              <span class="exp-org">SERNA</span>
-              <span class="exp-category-tag" data-i18n="tagGovGis">Gobierno · GIS</span>
+              <span class="exp-tag">Gobierno · GIS</span>
             </div>
-            <div class="exp-body">
-              <h3 class="exp-role" data-i18n="exp7Role">Director del SINIA (2004–06) y Coordinador del SIT (1997–04)</h3>
-              <p class="exp-desc" data-i18n="exp7Desc">
-                Concepción y dirección de plataforma con 60+ KPIs (base de GEO Honduras 2005), conexión internacional con GEOSS y SERVIR, y diseño original del Sistema de Información Territorial (SIT).
-              </p>
-              <ul class="exp-highlights">
-                <li data-i18n="exp7H1">60+ KPIs (GEO Honduras 2005)</li>
-                <li>GEOSS &amp; SERVIR</li>
-                <li data-i18n="exp7H3">Diseño original del SIT</li>
-              </ul>
+            <h3 class="exp-role">Director del SINIA (2004–2006) · Coordinador del SIT (1997–2004)</h3>
+            <p class="exp-org">SERNA — Secretaría de Recursos Naturales y Ambiente</p>
+            <div class="exp-metrics">
+              <div class="metric-box">
+                <span class="metric-num">60+</span>
+                <span class="metric-lbl">KPIs ambientales integrados (GEO Honduras 2005)</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">2 redes</span>
+                <span class="metric-lbl">Interconexión global con GEOSS y SERVIR</span>
+              </div>
+              <div class="metric-box">
+                <span class="metric-num">9 años</span>
+                <span class="metric-lbl">Dirección y diseño inicial de SIT y SINIA</span>
+              </div>
             </div>
-          </li>
-        </ol>
+            <ul class="exp-bullets">
+              <li><strong>60+ KPIs:</strong> Conceptualización y puesta en marcha de la plataforma tecnológica capaz de procesar más de 60 indicadores ambientales, base del informe GEO Honduras 2005.</li>
+              <li><strong>Conexión Global:</strong> Integración del nodo Honduras con redes globales (GEOSS, SERVIR), abriendo acceso a datos satelitales, entre otros.</li>
+              <li><strong>Estándares en el Territorio:</strong> Liderazgo en el diseño original del Sistema de Información Territorial (SIT), insumo vital para la Estrategia Nacional de Biodiversidad y el ordenamiento territorial.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Publicaciones -->
+    <section class="section" id="publicaciones">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Producción Científica</span>
+          <h2 class="section-title">Publicaciones con Ficha Bibliográfica Completa</h2>
+          <p class="section-lead">Artículos, ponencias indexadas, investigaciones y publicaciones nacionales en coautoría con DOI, ISSN, ISBN, volumen, número, páginas, hallazgos clave y cita APA copiable.</p>
+        </div>
+
+        <div class="pub-summary">
+          <div class="pub-stat">
+            <strong>3</strong>
+            <span>Indexadas en LACCEI / LEIRD (2026) con DOI</span>
+          </div>
+          <div class="pub-stat">
+            <strong>4</strong>
+            <span>Artículos en revistas arbitradas (INNOVARE · Yaxkin)</span>
+          </div>
+          <div class="pub-stat">
+            <strong>2</strong>
+            <span>Investigación doctoral y monografía técnica</span>
+          </div>
+          <div class="pub-stat">
+            <strong>9</strong>
+            <span>Publicaciones nacionales en coautoría</span>
+          </div>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filtrar publicaciones">
+          <button class="filter-btn active" type="button" data-filter-group="pub" data-filter="all">Todas (18)</button>
+          <button class="filter-btn" type="button" data-filter-group="pub" data-filter="indexada">Indexadas (3)</button>
+          <button class="filter-btn" type="button" data-filter-group="pub" data-filter="revista">Revistas Arbitradas (4)</button>
+          <button class="filter-btn" type="button" data-filter-group="pub" data-filter="estudio">Monografía &amp; Doctoral (2)</button>
+          <button class="filter-btn" type="button" data-filter-group="pub" data-filter="coautoria">Coautorías Nacionales (9)</button>
+        </div>
+
+        <div class="pub-list" id="pubList">
+          <!-- LEIRD 2026 -->
+          <article class="pub-card" data-category="indexada">
+            <div class="pub-badges">
+              <span class="pub-year">2026</span>
+              <span class="pub-type">Conferencia Indexada · Full Paper #281</span>
+              <span class="pub-type">Publicado · 12 dic. 2026</span>
+              <span class="pub-type">CC BY-NC-SA 4.0</span>
+            </div>
+            <h3 class="pub-title">Firm Performance and Sustainable Competitiveness in Developing Markets: A Systematic Review (2015–2025) of Management Models Under the CIMO Framework</h3>
+            <p class="pub-title-alt">Título en español: Desempeño Empresarial y Competitividad Sostenible en Mercados en Desarrollo: Una Revisión Sistemática (2015–2025) de Modelos de Gestión Bajo el Marco CIMO.</p>
+            <p class="pub-authors">Rodríguez Rivera, J. R., &amp; Irías, F. D. (UNITEC, Honduras)</p>
+            <p class="pub-venue">6th LACCEI International Multiconference on Entrepreneurship, Innovation and Regional Development (LEIRD 2026), San Juan, Puerto Rico (1–3 dic. 2026). Vol. 2, No. 15.</p>
+            <div class="pub-findings">
+              <strong>Resultados clave:</strong> Revisión sistemática bajo protocolos CIMO y PRISMA en Scopus (2015–2025); selección de <strong>25 artículos originales</strong>. Evaluación crítica de riesgo de sesgo: <strong>9 bajo, 8 moderado y 8 alto riesgo</strong>. Confirma que la transformación digital y el aprendizaje organizacional median el camino hacia la competitividad sostenible bajo Calidad 5.0.
+            </div>
+            <div class="pub-meta-grid">
+              <div class="pub-meta-item">
+                <strong>DOI</strong>
+                <a href="https://doi.org/10.18687/LEIRD2026.1.1.281" target="_blank" rel="noopener noreferrer">10.18687/LEIRD2026.1.1.281</a>
+              </div>
+              <div class="pub-meta-item">
+                <strong>ISSN (Online)</strong>
+                <span>2414-6390</span>
+              </div>
+              <div class="pub-meta-item">
+                <strong>ISBN</strong>
+                <span>978-628-96613-4-7</span>
+              </div>
+              <div class="pub-meta-item">
+                <strong>Volumen / Número</strong>
+                <span>Vol. 2, No. 15 · Paper #281</span>
+              </div>
+            </div>
+            <div class="pub-actions">
+              <a class="btn-sm btn-sm-navy" href="https://doi.org/10.18687/LEIRD2026.1.1.281" target="_blank" rel="noopener noreferrer">Abrir DOI ↗</a>
+              <button class="btn-sm copy-cite" type="button" data-cite="Rodríguez Rivera, J. R., & Irías, F. D. (2026). Firm performance and sustainable competitiveness in developing markets: A systematic review (2015–2025) of management models under the CIMO framework. LACCEI, 2(15). https://doi.org/10.18687/LEIRD2026.1.1.281">Copiar cita APA</button>
+            </div>
+          </article>
+
+          <!-- LACCEI 2026 #2337 -->
+          <article class="pub-card" data-category="indexada">
+            <div class="pub-badges">
+              <span class="pub-year">2026</span>
+              <span class="pub-type">Conferencia Indexada · Paper #2337</span>
+              <span class="pub-type">Santiago, Chile · 15–17 jul. 2026</span>
+            </div>
+            <h3 class="pub-title">Structural Inequality and Exogenous Shocks: A Data Mining Analysis of Rural Secondary Education in Honduras (2015–2023)</h3>
+            <p class="pub-title-alt">Título en español: Desigualdad Estructural y Choques Exógenos: Un Análisis de Minería de Datos sobre la Educación Media Rural en Honduras (2015–2023).</p>
+            <p class="pub-authors">Rodríguez Rivera, J. R. (UNITEC, Honduras)</p>
+            <p class="pub-venue">24th LACCEI International Multi-Conference for Engineering, Education and Technology — Proceedings, Vol. 1, No. 14 (jul. 2026), Santiago, Chile.</p>
+            <div class="pub-findings">
+              <strong>Resultados clave:</strong> Panel longitudinal SEDUC (<strong>&gt;280,000 registros</strong>). Gradient Boosting alcanzó <strong>R² = 0.9825</strong> (MSE = 0.37) frente a regresión lineal (R² ≈ 0.60); pruebas Chi-cuadrado confirmaron efecto diferencial de género en deserción post-pandemia (<strong>p &lt; 0.001</strong>).
+            </div>
+            <div class="pub-meta-grid">
+              <div class="pub-meta-item">
+                <strong>DOI</strong>
+                <a href="https://doi.org/10.18687/LACCEI2026.1.1.2337" target="_blank" rel="noopener noreferrer">10.18687/LACCEI2026.1.1.2337</a>
+              </div>
+              <div class="pub-meta-item">
+                <strong>ISSN (Online)</strong>
+                <span>2414-6390</span>
+              </div>
+              <div class="pub-meta-item">
+                <strong>ISBN</strong>
+                <span>978-628-96613-3-0</span>
+              </div>
+              <div class="pub-meta-item">
+                <strong>Volumen / Número</strong>
+                <span>Vol. 1, No. 14 · Paper #2337</span>
+              </div>
+            </div>
+            <div class="pub-actions">
+              <a class="btn-sm btn-sm-navy" href="https://doi.org/10.18687/LACCEI2026.1.1.2337" target="_blank" rel="noopener noreferrer">Abrir DOI ↗</a>
+              <button class="btn-sm copy-cite" type="button" data-cite="Rodríguez Rivera, J. R. (2026). Structural inequality and exogenous shocks: A data mining analysis of rural secondary education in Honduras (2015–2023). LACCEI, 1(14). https://doi.org/10.18687/LACCEI2026.1.1.2337">Copiar cita APA</button>
+            </div>
+          </article>
+
+          <!-- LACCEI 2026 #2322 -->
+          <article class="pub-card" data-category="indexada">
+            <div class="pub-badges">
+              <span class="pub-year">2026</span>
+              <span class="pub-type">Conferencia Indexada · Paper #2322</span>
+              <span class="pub-type">Publicado · 27 jul. 2026</span>
+              <span class="pub-type">CC BY-NC-SA 4.0</span>
+            </div>
+            <h3 class="pub-title">Predictive Determinants of Migratory Intention in Honduras: Modeling by Logistic Regression and INE 2023 Data</h3>
+            <p class="pub-authors">Martinez Avila, J. S., Cacho Arzu, M. A., &amp; Rodríguez Rivera, J. R. (UNITEC, Honduras)</p>
+            <p class="pub-venue">24th LACCEI International Multi-Conference for Engineering, Education and Technology — Proceedings, Vol. 1, No. 14 (jul. 2026), Santiago, Chile.</p>
+            <div class="pub-findings">
+              <strong>Resultados clave:</strong> Muestra de <strong>7,616 hogares</strong> de la Encuesta Permanente de Hogares de Propósitos Múltiples (EPHPM 2023, INE; módulo de migración y remesas). Regresión logística con balanceo; contar con familiares en el exterior fue el factor con mayor peso (<strong>OR ≈ 2.08</strong>).
+            </div>
+            <div class="pub-meta-grid">
+              <div class="pub-meta-item">
+                <strong>DOI</strong>
+                <a href="https://doi.org/10.18687/LACCEI2026.1.1.2322" target="_blank" rel="noopener noreferrer">10.18687/LACCEI2026.1.1.2322</a>
+              </div>
+              <div class="pub-meta-item">
+                <strong>ISSN (Online)</strong>
+                <span>2414-6390</span>
+              </div>
+              <div class="pub-meta-item">
+                <strong>ISBN</strong>
+                <span>978-628-96613-3-0</span>
+              </div>
+              <div class="pub-meta-item">
+                <strong>Volumen / Número</strong>
+                <span>Vol. 1, No. 14 · Paper #2322</span>
+              </div>
+            </div>
+            <div class="pub-actions">
+              <a class="btn-sm btn-sm-navy" href="https://doi.org/10.18687/LACCEI2026.1.1.2322" target="_blank" rel="noopener noreferrer">Abrir DOI ↗</a>
+              <button class="btn-sm copy-cite" type="button" data-cite="Martinez Avila, J. S., Cacho Arzu, M. A., & Rodríguez Rivera, J. R. (2026). Predictive determinants of migratory intention in Honduras: Modeling by logistic regression and INE 2023 data. LACCEI, 1(14). https://doi.org/10.18687/LACCEI2026.1.1.2322">Copiar cita APA</button>
+            </div>
+          </article>
+
+          <!-- INNOVARE 2021 -->
+          <article class="pub-card" data-category="revista">
+            <div class="pub-badges">
+              <span class="pub-year">2021</span>
+              <span class="pub-type">Revista Arbitrada</span>
+              <span class="pub-type">UNITEC</span>
+            </div>
+            <h3 class="pub-title">Ciencia de datos a través de las Tecnologías de Información Geográficas (TIG) en el sur de Honduras (2009–2018)</h3>
+            <p class="pub-authors">Rodríguez Rivera, J. R. (Facultad de Postgrado, UNITEC)</p>
+            <p class="pub-venue">INNOVARE: Revista de Ciencia y Tecnología, Vol. 10, No. 3 (Suplemento 2), pág. 10 (diciembre de 2021).</p>
+            <div class="pub-findings">
+              <strong>Resumen metodológico:</strong> Evaluación multitemporal (2009, 2014 y 2018) de cambios en cobertura vegetal en los departamentos de <strong>Choluteca y Valle</strong>; capas dicotómicas integradas en un modelo de regresión logística para estimar la probabilidad de cambio asociada a la dinámica poblacional.
+            </div>
+            <div class="pub-meta-grid">
+              <div class="pub-meta-item">
+                <strong>ISSN-e</strong>
+                <span>2310-290X</span>
+              </div>
+              <div class="pub-meta-item">
+                <strong>Volumen / Número</strong>
+                <span>Vol. 10, No. 3 (Suplemento 2)</span>
+              </div>
+              <div class="pub-meta-item">
+                <strong>Página</strong>
+                <span>pág. 10</span>
+              </div>
+              <div class="pub-meta-item">
+                <strong>DOI / Serie revista</strong>
+                <span>Prefijo 10.5377/innovare · Suplemento de resúmenes</span>
+              </div>
+            </div>
+            <div class="pub-actions">
+              <button class="btn-sm copy-cite" type="button" data-cite="Rodríguez Rivera, J. R. (2021). Ciencia de datos a través de las Tecnologías de Información Geográficas (TIG) en el sur de Honduras (2009–2018). Innovare: Revista de Ciencia y Tecnología, 10(3, Supl. 2), 10. ISSN-e 2310-290X.">Copiar cita APA</button>
+            </div>
+          </article>
+
+          <!-- Yaxkin 2010 -->
+          <article class="pub-card" data-category="revista">
+            <div class="pub-badges">
+              <span class="pub-year">2010</span>
+              <span class="pub-type">Revista Arbitrada</span>
+              <span class="pub-type">IHAH · Tegucigalpa</span>
+            </div>
+            <h3 class="pub-title">¿Cómo afectan las tecnologías no intrusivas a los estudios de evaluación y exploración de hábitats humanos y posibles sitios arqueológicos?</h3>
+            <p class="pub-authors">Rodríguez Rivera, J. R., &amp; Castillo, P.</p>
+            <p class="pub-venue">Revista Yaxkin, Año 35, Vol. XXVI, No. 1 (2010). Instituto Hondureño de Antropología e Historia (IHAH), Tegucigalpa, Honduras.</p>
+            <div class="pub-meta-grid">
+              <div class="pub-meta-item">
+                <strong>ISSN</strong>
+                <span>0254-7627</span>
+              </div>
+              <div class="pub-meta-item">
+                <strong>Año / Volumen / Número</strong>
+                <span>Año 35, Vol. XXVI, No. 1</span>
+              </div>
+              <div class="pub-meta-item">
+                <strong>Editorial</strong>
+                <span>IHAH (Unidad de Divulgación)</span>
+              </div>
+              <div class="pub-meta-item">
+                <strong>Idioma</strong>
+                <span>Español</span>
+              </div>
+            </div>
+            <div class="pub-actions">
+              <button class="btn-sm copy-cite" type="button" data-cite="Rodríguez Rivera, J. R., & Castillo, P. (2010). ¿Cómo afectan las tecnologías no intrusivas a los estudios de evaluación y exploración de hábitats humanos y posibles sitios arqueológicos? Yaxkin, Año 35, Vol. XXVI(1). ISSN 0254-7627.">Copiar cita APA</button>
+            </div>
+          </article>
+
+          <!-- Yaxkin 2009 -->
+          <article class="pub-card" data-category="revista">
+            <div class="pub-badges">
+              <span class="pub-year">2009</span>
+              <span class="pub-type">Revista Arbitrada</span>
+              <span class="pub-type">IHAH · Tegucigalpa</span>
+            </div>
+            <h3 class="pub-title">Los sistemas de información geográfica como herramienta para la gestión del patrimonio (lugares de interés arqueológico)</h3>
+            <p class="pub-authors">Rodríguez Rivera, J. R.</p>
+            <p class="pub-venue">Revista Yaxkin, Año 34, Vol. XXV, No. 1 (2009). Instituto Hondureño de Antropología e Historia (IHAH), Tegucigalpa, Honduras.</p>
+            <div class="pub-meta-grid">
+              <div class="pub-meta-item">
+                <strong>ISSN</strong>
+                <span>0254-7627</span>
+              </div>
+              <div class="pub-meta-item">
+                <strong>Año / Volumen / Número</strong>
+                <span>Año 34, Vol. XXV, No. 1</span>
+              </div>
+              <div class="pub-meta-item">
+                <strong>Editorial</strong>
+                <span>IHAH</span>
+              </div>
+              <div class="pub-meta-item">
+                <strong>Idioma</strong>
+                <span>Español</span>
+              </div>
+            </div>
+            <div class="pub-actions">
+              <button class="btn-sm copy-cite" type="button" data-cite="Rodríguez Rivera, J. R. (2009). Los sistemas de información geográfica como herramienta para la gestión del patrimonio (lugares de interés arqueológico). Yaxkin, Año 34, Vol. XXV(1). ISSN 0254-7627.">Copiar cita APA</button>
+            </div>
+          </article>
+
+          <!-- Yaxkin 2007 -->
+          <article class="pub-card" data-category="revista">
+            <div class="pub-badges">
+              <span class="pub-year">2007</span>
+              <span class="pub-type">Revista Arbitrada</span>
+              <span class="pub-type">IHAH · Tegucigalpa</span>
+            </div>
+            <h3 class="pub-title">Nuevo reto para el IHAH: Implementación de nuevas tecnologías para la gestión patrimonial</h3>
+            <p class="pub-authors">Rodríguez Rivera, J. R.</p>
+            <p class="pub-venue">Revista Yaxkin, Año 32, Vol. XXIII, No. 2 (2007), pp. 111–125. Instituto Hondureño de Antropología e Historia (IHAH), Tegucigalpa, Honduras.</p>
+            <div class="pub-meta-grid">
+              <div class="pub-meta-item">
+                <strong>ISSN</strong>
+                <span>0254-7627</span>
+              </div>
+              <div class="pub-meta-item">
+                <strong>Año / Volumen / Número</strong>
+                <span>Año 32, Vol. XXIII, No. 2</span>
+              </div>
+              <div class="pub-meta-item">
+                <strong>Páginas</strong>
+                <span>pp. 111–125</span>
+              </div>
+              <div class="pub-meta-item">
+                <strong>Indexación</strong>
+                <span>Anthropological Index Online</span>
+              </div>
+            </div>
+            <div class="pub-actions">
+              <button class="btn-sm copy-cite" type="button" data-cite="Rodríguez Rivera, J. R. (2007). Nuevo reto para el IHAH: Implementación de nuevas tecnologías para la gestión patrimonial. Yaxkin, Año 32, Vol. XXIII(2), 111–125. ISSN 0254-7627.">Copiar cita APA</button>
+            </div>
+          </article>
+
+          <!-- Doctoral 2025 -->
+          <article class="pub-card" data-category="estudio">
+            <div class="pub-badges">
+              <span class="pub-year">2025</span>
+              <span class="pub-type">Investigación Doctoral</span>
+              <span class="pub-type">UNITEC</span>
+            </div>
+            <h3 class="pub-title">Microfundamentos de la política monetaria: un modelo de equilibrio de agentes racionales para el caso del Banco Central de Honduras (BCH)</h3>
+            <p class="pub-authors">Rodríguez Rivera, J. R.</p>
+            <p class="pub-venue">Doctorado en Economía y Negocios (Programa de Postgrado), UNITEC, Tegucigalpa, Honduras (2025).</p>
+            <div class="pub-meta-grid">
+              <div class="pub-meta-item">
+                <strong>Tipo de documento</strong>
+                <span>Working Paper / Investigación doctoral</span>
+              </div>
+              <div class="pub-meta-item">
+                <strong>Institución</strong>
+                <span>Universidad Tecnológica Centroamericana (UNITEC)</span>
+              </div>
+              <div class="pub-meta-item">
+                <strong>Área</strong>
+                <span>Macroeconomía y Política Monetaria</span>
+              </div>
+            </div>
+            <div class="pub-actions">
+              <button class="btn-sm copy-cite" type="button" data-cite="Rodríguez Rivera, J. R. (2025). Microfundamentos de la política monetaria: un modelo de equilibrio de agentes racionales para el caso del Banco Central de Honduras (BCH). Doctorado en Economía y Negocios, UNITEC, Tegucigalpa, Honduras.">Copiar cita APA</button>
+            </div>
+          </article>
+
+          <!-- Monografia Cobertura Vegetal -->
+          <article class="pub-card" data-category="estudio">
+            <div class="pub-badges">
+              <span class="pub-year">2012 / 2016</span>
+              <span class="pub-type">Monografía Técnica</span>
+              <span class="pub-type">Registrada en Google Scholar</span>
+            </div>
+            <h3 class="pub-title">Dinámica de cambios en la cobertura vegetal (1975–2005)</h3>
+            <p class="pub-authors">Rodríguez Rivera, J. R.</p>
+            <p class="pub-venue">Tegucigalpa, Honduras (febrero de 2012; edición registrada en Google Scholar en 2016).</p>
+            <div class="pub-meta-grid">
+              <div class="pub-meta-item">
+                <strong>Tipo</strong>
+                <span>Estudio geoespacial multitemporal (30 años)</span>
+              </div>
+              <div class="pub-meta-item">
+                <strong>Citas registradas</strong>
+                <span>1 cita académica (Google Scholar)</span>
+              </div>
+              <div class="pub-meta-item">
+                <strong>Lugar</strong>
+                <span>Tegucigalpa, Honduras</span>
+              </div>
+            </div>
+            <div class="pub-actions">
+              <button class="btn-sm copy-cite" type="button" data-cite="Rodríguez Rivera, J. R. (2012). Dinámica de cambios en la cobertura vegetal (1975–2005). Tegucigalpa, Honduras.">Copiar cita APA</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- 9 Coautorias Nacionales -->
+        <div class="national-block" id="coautoriasBlock" data-category="coautoria">
+          <h3 class="national-title">Coautor en Publicaciones Nacionales Estratégicas (9)</h3>
+          <div class="national-grid">
+            <div class="nat-card">
+              <div class="nat-year">2005</div>
+              <div class="nat-name">Informe sobre el Estado del Medio Ambiente — GEO Honduras (2005)</div>
+              <div class="nat-role">Coautor · Base tecnológica de 60+ indicadores del SINIA</div>
+            </div>
+            <div class="nat-card">
+              <div class="nat-year">2000</div>
+              <div class="nat-name">Estado del Medio Ambiente (2000)</div>
+              <div class="nat-role">Coautor · Publicación nacional ambiental</div>
+            </div>
+            <div class="nat-card">
+              <div class="nat-year">Informe Nacional</div>
+              <div class="nat-name">Ficha Informativa del Sitio Ramsar 1000: Golfo de Fonseca</div>
+              <div class="nat-role">Coautor · Instrumento técnico de conservación</div>
+            </div>
+            <div class="nat-card">
+              <div class="nat-year">Informe Nacional</div>
+              <div class="nat-name">Estrategia Nacional de Biodiversidad</div>
+              <div class="nat-role">Coautor · Insumos espaciales y diseño del SIT</div>
+            </div>
+            <div class="nat-card">
+              <div class="nat-year">Informe Nacional</div>
+              <div class="nat-name">Estudio sobre Diversidad Biológica de la República de Honduras</div>
+              <div class="nat-role">Coautor · Diagnóstico nacional</div>
+            </div>
+            <div class="nat-card">
+              <div class="nat-year">Informe Técnico</div>
+              <div class="nat-name">Propuesta de Protección para 10 Áreas Ubicadas en el Golfo de Fonseca</div>
+              <div class="nat-role">Coautor · Zonificación y conservación</div>
+            </div>
+            <div class="nat-card">
+              <div class="nat-year">Informe Regional</div>
+              <div class="nat-name">Corredor Biológico Mesoamericano Pacífico Sur de Honduras</div>
+              <div class="nat-role">Coautor · Gestión territorial y biodiversidad</div>
+            </div>
+            <div class="nat-card">
+              <div class="nat-year">Documento de Estado</div>
+              <div class="nat-name">Libro Blanco de la Defensa Nacional</div>
+              <div class="nat-role">Coautor · Publicación oficial nacional</div>
+            </div>
+            <div class="nat-card">
+              <div class="nat-year">1997</div>
+              <div class="nat-name">Perfil Ambiental de Honduras (1997)</div>
+              <div class="nat-role">Coautor · Línea base ambiental nacional</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certificaciones -->
+    <section class="section" id="certificaciones">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Formación Continua Especializada</span>
+          <h2 class="section-title">Certificaciones y Cursos por Área Temática (66)</h2>
+          <p class="section-lead">Resumen de las 66 certificaciones, diplomados y cursos especializados completados entre 1989 y 2026.</p>
+        </div>
+
+        <div class="cert-overview" aria-label="Gráfico de distribución de certificaciones por área temática">
+          <div class="cert-bar-row">
+            <span class="cert-bar-label">SIG &amp; Sensores Remotos</span>
+            <div class="cert-bar-track"><div class="cert-bar-fill" style="width: 100%;"></div></div>
+            <span class="cert-bar-count">15</span>
+          </div>
+          <div class="cert-bar-row">
+            <span class="cert-bar-label">Estadística, Data Science, IA &amp; Analítica</span>
+            <div class="cert-bar-track"><div class="cert-bar-fill" style="width: 100%;"></div></div>
+            <span class="cert-bar-count">15</span>
+          </div>
+          <div class="cert-bar-row">
+            <span class="cert-bar-label">Recursos Naturales y Ordenamiento Territorial</span>
+            <div class="cert-bar-track"><div class="cert-bar-fill" style="width: 66.7%;"></div></div>
+            <span class="cert-bar-count">10</span>
+          </div>
+          <div class="cert-bar-row">
+            <span class="cert-bar-label">Gestión, Desarrollo, Diseño Web &amp; TI</span>
+            <div class="cert-bar-track"><div class="cert-bar-fill" style="width: 66.7%;"></div></div>
+            <span class="cert-bar-count">10</span>
+          </div>
+          <div class="cert-bar-row">
+            <span class="cert-bar-label">Docencia Superior, Pedagogía &amp; Ética</span>
+            <div class="cert-bar-track"><div class="cert-bar-fill" style="width: 60%;"></div></div>
+            <span class="cert-bar-count">9</span>
+          </div>
+          <div class="cert-bar-row">
+            <span class="cert-bar-label">Gestión de Riesgos y Desastres</span>
+            <div class="cert-bar-track"><div class="cert-bar-fill" style="width: 46.7%;"></div></div>
+            <span class="cert-bar-count">7</span>
+          </div>
+        </div>
+
+        <div class="cert-controls">
+          <div class="filter-bar" role="tablist" aria-label="Filtrar certificaciones por área">
+            <button class="filter-btn active" type="button" data-filter-group="cert" data-filter="all">Todas (66)</button>
+            <button class="filter-btn" type="button" data-filter-group="cert" data-filter="gis">SIG &amp; Sensores (15)</button>
+            <button class="filter-btn" type="button" data-filter-group="cert" data-filter="data">Data Science &amp; IA (15)</button>
+            <button class="filter-btn" type="button" data-filter-group="cert" data-filter="territorio">Territorio (10)</button>
+            <button class="filter-btn" type="button" data-filter-group="cert" data-filter="docencia">Docencia (9)</button>
+            <button class="filter-btn" type="button" data-filter-group="cert" data-filter="riesgos">Riesgos (7)</button>
+            <button class="filter-btn" type="button" data-filter-group="cert" data-filter="ti">Gestión &amp; TI (10)</button>
+          </div>
+          <input class="cert-search" id="certSearch" type="search" placeholder="Buscar curso o institución..." aria-label="Buscar certificaciones">
+        </div>
+
+        <div class="cert-grid" id="certGrid">
+          <!-- SIG & Sensores Remotos (15) -->
+          <article class="cert-area" data-category="gis">
+            <div class="cert-area-header">
+              <h3 class="cert-area-title">Sistemas de Información Geográfica (SIG) y Sensores Remotos</h3>
+              <span class="cert-area-count">15</span>
+            </div>
+            <ul class="cert-list">
+              <li class="cert-item"><span class="cert-name">Introduction to GIS for Development Programming</span><span class="cert-meta">USAID GeoCenter · 2016</span></li>
+              <li class="cert-item"><span class="cert-name">Herramientas SIG para Aumentar la Resiliencia Climática</span><span class="cert-meta">USAID, CIAT, Zamorano · 2016</span></li>
+              <li class="cert-item"><span class="cert-name">Taller Arqueología 3D y Tecnologías Espaciales</span><span class="cert-meta">IHAH · 2009</span></li>
+              <li class="cert-item"><span class="cert-name">Prototipado Rápido de Sensores de la NASA en SERVIR</span><span class="cert-meta">NASA, CATHALAC, CCAD · 2007</span></li>
+              <li class="cert-item"><span class="cert-name">Certificación GIS ESRI (ArcHydro, Análisis Avanzado, ArcGIS I y II)</span><span class="cert-meta">ESRI, Texas, EE. UU. · 2005</span></li>
+              <li class="cert-item"><span class="cert-name">Teledetección y Procesamiento de Imágenes para Modelación de Carbono</span><span class="cert-meta">CCAD, NASA · 2004</span></li>
+              <li class="cert-item"><span class="cert-name">Formulación de Indicadores Regionales sobre Biodiversidad</span><span class="cert-meta">CCAD, CEPAL-ILPES · 2004</span></li>
+              <li class="cert-item"><span class="cert-name">Capacitación en el Sistema Regional de Información Ambiental</span><span class="cert-meta">CCAD, SAM · 2004</span></li>
+              <li class="cert-item"><span class="cert-name">Aplicación de SIG para el Análisis de Amenazas y Peligros Naturales</span><span class="cert-meta">COPECO, ITC Holanda · 2003</span></li>
+              <li class="cert-item"><span class="cert-name">Identificación de Necesidades de Capacitación en SIG</span><span class="cert-meta">COPECO, ITC Holanda · 2003</span></li>
+              <li class="cert-item"><span class="cert-name">Diplomado Avanzado en SIG</span><span class="cert-meta">USAID, USGS, UNITEC · 2001</span></li>
+              <li class="cert-item"><span class="cert-name">Diplomas Técnicos en SIG (ArcView Avanzado, Erdas Imagine, Orthobase, Sensores Remotos, GPS, Fotointerpretación)</span><span class="cert-meta">USAID, USGS, UNITEC · 2001</span></li>
+              <li class="cert-item"><span class="cert-name">Análisis Espacial con ArcView GIS</span><span class="cert-meta">SIG de Honduras · 2000</span></li>
+              <li class="cert-item"><span class="cert-name">Procesamiento Digital de Imágenes PCI</span><span class="cert-meta">CCRS, OEAC-UNAH · 1999</span></li>
+              <li class="cert-item"><span class="cert-name">Taller Internacional sobre Sistemas de Información Geográfica</span><span class="cert-meta">SERNA, PROGOLFO · 1998</span></li>
+            </ul>
+          </article>
+
+          <!-- Data Science, Estadistica, IA & Analitica (15) -->
+          <article class="cert-area" data-category="data">
+            <div class="cert-area-header">
+              <h3 class="cert-area-title">Estadística, Data Science, IA &amp; Analítica</h3>
+              <span class="cert-area-count">15</span>
+            </div>
+            <ul class="cert-list">
+              <li class="cert-item"><span class="cert-name">AI Fundamentals with Claude</span><span class="cert-meta">Anthropic, Coursera · 2026</span></li>
+              <li class="cert-item"><span class="cert-name">Marketing Analytics: Data Predictions and Dashboards</span><span class="cert-meta">Starweaver, Coursera · 2026</span></li>
+              <li class="cert-item"><span class="cert-name">Introduction to Google Looker</span><span class="cert-meta">Google Cloud, Coursera · 2026</span></li>
+              <li class="cert-item"><span class="cert-name">Start Writing Prompts like a Pro</span><span class="cert-meta">Google, Coursera · 2025</span></li>
+              <li class="cert-item"><span class="cert-name">Diplomado en Big Data y Procesamiento Masivo</span><span class="cert-meta">Edutin Academy · 2022</span></li>
+              <li class="cert-item"><span class="cert-name">Programador en Python</span><span class="cert-meta">Edutin Academy · 2022</span></li>
+              <li class="cert-item"><span class="cert-name">Programador en Lenguaje R</span><span class="cert-meta">Edutin Academy · 2022</span></li>
+              <li class="cert-item"><span class="cert-name">Business Intelligence con Power BI</span><span class="cert-meta">Edutin Academy · 2022</span></li>
+              <li class="cert-item"><span class="cert-name">Medidas y Fórmulas DAX en Power BI</span><span class="cert-meta">G-Talent.net · 2022</span></li>
+              <li class="cert-item"><span class="cert-name">Power BI Completo</span><span class="cert-meta">G-Talent.net · 2022</span></li>
+              <li class="cert-item"><span class="cert-name">Administrador de Base de Datos en SQL Server 2019</span><span class="cert-meta">Edutin Academy · 2022</span></li>
+              <li class="cert-item"><span class="cert-name">Base de Datos MySQL</span><span class="cert-meta">INFOP · 2020</span></li>
+              <li class="cert-item"><span class="cert-name">Econometría y Análisis Estadístico en STATA 7</span><span class="cert-meta">Centro Educacional GBM · 2002</span></li>
+              <li class="cert-item"><span class="cert-name">Técnicas y Métodos Estadísticos y de Muestreo</span><span class="cert-meta">U.S. Census Bureau, INE · 2002</span></li>
+              <li class="cert-item"><span class="cert-name">Difusión y Tratamiento de Datos Estadísticos</span><span class="cert-meta">U.S. Census Bureau, INE · 2001</span></li>
+            </ul>
+          </article>
+
+          <!-- Recursos Naturales y Ordenamiento Territorial (10) -->
+          <article class="cert-area" data-category="territorio">
+            <div class="cert-area-header">
+              <h3 class="cert-area-title">Recursos Naturales y Planificación Territorial</h3>
+              <span class="cert-area-count">10</span>
+            </div>
+            <ul class="cert-list">
+              <li class="cert-item"><span class="cert-name">Mapeo de Cobertura Terrestre</span><span class="cert-meta">FAO, PNUMA, CENAT · 2005</span></li>
+              <li class="cert-item"><span class="cert-name">Uso de Tierra y Dinámica de Cobertura para Gestión del Carbono</span><span class="cert-meta">NASA, CATHALAC, USAID · 2005</span></li>
+              <li class="cert-item"><span class="cert-name">Técnico Básico en Ordenamiento Territorial</span><span class="cert-meta">SERNA, INYPSA · 2005</span></li>
+              <li class="cert-item"><span class="cert-name">Capacitación en Ordenamiento Territorial (40 horas)</span><span class="cert-meta">SERNA, INYPSA · 2005</span></li>
+              <li class="cert-item"><span class="cert-name">Red Nacional de Cuencas Costeras Atlánticas</span><span class="cert-meta">SERNA, ACDI · 2005</span></li>
+              <li class="cert-item"><span class="cert-name">Elaboración del Informe GEO Honduras 2005</span><span class="cert-meta">SERNA, PNUMA · 2005</span></li>
+              <li class="cert-item"><span class="cert-name">Manejo Integrado de Zonas Costeras</span><span class="cert-meta">SERNA, ONUDI · 2002</span></li>
+              <li class="cert-item"><span class="cert-name">Hidrología Aplicada al Manejo y Protección de Cuencas frente a Inundaciones</span><span class="cert-meta">AECI, CEDEX · 2000</span></li>
+              <li class="cert-item"><span class="cert-name">Evaluación de Impacto Ambiental</span><span class="cert-meta">SERNA · 2000</span></li>
+              <li class="cert-item"><span class="cert-name">Herramientas Metodológicas para Recursos Naturales y Toma de Decisiones</span><span class="cert-meta">CIAT, ENA · 1999</span></li>
+            </ul>
+          </article>
+
+          <!-- Docencia Superior, Pedagogia & Etica (9) -->
+          <article class="cert-area" data-category="docencia">
+            <div class="cert-area-header">
+              <h3 class="cert-area-title">Docencia Superior, Pedagogía &amp; Ética</h3>
+              <span class="cert-area-count">9</span>
+            </div>
+            <ul class="cert-list">
+              <li class="cert-item"><span class="cert-name">Código de Conducta Ética</span><span class="cert-meta">UNITEC, Coursera · 2025</span></li>
+              <li class="cert-item"><span class="cert-name">Congreso de Innovación Educativa CIE 2025</span><span class="cert-meta">UNITEC · 2025</span></li>
+              <li class="cert-item"><span class="cert-name">Taller de IA como Asistente al Docente</span><span class="cert-meta">UNITEC · 2025</span></li>
+              <li class="cert-item"><span class="cert-name">Taller IA en el Procesamiento de Datos</span><span class="cert-meta">UNITEC · 2025</span></li>
+              <li class="cert-item"><span class="cert-name">Taller Normas APA 7.ª edición para Investigación</span><span class="cert-meta">UNITEC CRAI · 2025</span></li>
+              <li class="cert-item"><span class="cert-name">Modelo Educativo Institucional</span><span class="cert-meta">UNITEC, Coursera · 2025</span></li>
+              <li class="cert-item"><span class="cert-name">Inducción Docente en Educación Superior</span><span class="cert-meta">UNITEC, Coursera · 2024</span></li>
+              <li class="cert-item"><span class="cert-name">Tutor Virtual en Educación Superior</span><span class="cert-meta">INFOP · 2020</span></li>
+              <li class="cert-item"><span class="cert-name">Planificación y Métodos de Instrucción Pedagógica</span><span class="cert-meta">INFOP · 2019</span></li>
+            </ul>
+          </article>
+
+          <!-- Gestion de Riesgos y Desastres (7) -->
+          <article class="cert-area" data-category="riesgos">
+            <div class="cert-area-header">
+              <h3 class="cert-area-title">Gestión de Riesgos y Desastres</h3>
+              <span class="cert-area-count">7</span>
+            </div>
+            <ul class="cert-list">
+              <li class="cert-item"><span class="cert-name">Gestión del Riesgo de Desastres para Comunicadores</span><span class="cert-meta">CEPREDENAC · 2013</span></li>
+              <li class="cert-item"><span class="cert-name">Seminario Implicaciones de los Desastres Naturales en Honduras</span><span class="cert-meta">UNESCO, SERNA · 2006</span></li>
+              <li class="cert-item"><span class="cert-name">Gestión Integrada de Riesgos y Desastres a Nivel Municipal</span><span class="cert-meta">COSUDE, CEPREDENAC, EIRD · 2005</span></li>
+              <li class="cert-item"><span class="cert-name">Síntesis de Vulnerabilidad Actual y Futura ante el Cambio Climático</span><span class="cert-meta">CATHALAC, PNUD · 2004</span></li>
+              <li class="cert-item"><span class="cert-name">Uso de Información sobre Peligros Naturales en Proyectos de Inversión</span><span class="cert-meta">JICA, UNI, INDECI · 2003</span></li>
+              <li class="cert-item"><span class="cert-name">Pasantía en Generación de Mapas Temáticos de Amenazas y Meteorología</span><span class="cert-meta">SNET · 2003</span></li>
+              <li class="cert-item"><span class="cert-name">Información Geográfica Aplicada a Mitigación de Desastres Naturales</span><span class="cert-meta">UNITEC, USAID, USGS · 2000</span></li>
+            </ul>
+          </article>
+
+          <!-- Gestion, Desarrollo, Diseño Web & TI (10) -->
+          <article class="cert-area" data-category="ti">
+            <div class="cert-area-header">
+              <h3 class="cert-area-title">Gestión, Desarrollo, Diseño Web &amp; TI</h3>
+              <span class="cert-area-count">10</span>
+            </div>
+            <ul class="cert-list">
+              <li class="cert-item"><span class="cert-name">SCRUM Foundation Professional Certificate (SFPC)</span><span class="cert-meta">CertiProf · 2020</span></li>
+              <li class="cert-item"><span class="cert-name">Normas de Bioseguridad</span><span class="cert-meta">INFOP · 2020</span></li>
+              <li class="cert-item"><span class="cert-name">Redes Sociales para Negocios</span><span class="cert-meta">INFOP · 2020</span></li>
+              <li class="cert-item"><span class="cert-name">Introducción a las TIC</span><span class="cert-meta">INFOP · 2017</span></li>
+              <li class="cert-item"><span class="cert-name">Relaciones Interpersonales</span><span class="cert-meta">INFOP · 2016</span></li>
+              <li class="cert-item"><span class="cert-name">X Curso en Debates Actuales del Desarrollo Humano</span><span class="cert-meta">UNAH, PNUD, ASDI · 2010</span></li>
+              <li class="cert-item"><span class="cert-name">Nivel Avanzado en Diseño Gráfico</span><span class="cert-meta">Level 7 Studios · 2009</span></li>
+              <li class="cert-item"><span class="cert-name">Nivel Avanzado en Diseño de Páginas Web</span><span class="cert-meta">Level 7 Studios · 2008</span></li>
+              <li class="cert-item"><span class="cert-name">Programador de Aplicaciones en Lenguaje COBOL</span><span class="cert-meta">CENI · 1993</span></li>
+              <li class="cert-item"><span class="cert-name">Técnico en Computación</span><span class="cert-meta">Desarrollos Electrónicos S. de R. L. · 1989</span></li>
+            </ul>
+          </article>
+        </div>
       </div>
     </section>
 
     <!-- Educación -->
-    <section id="educacion" class="education-section" tabindex="-1" aria-labelledby="education-heading">
+    <section class="section" id="educacion">
       <div class="container">
-        <header class="section-header reveal">
-          <p class="section-eyebrow" data-i18n="eduEyebrow">Formación Académica</p>
-          <h2 id="education-heading" class="section-title" data-i18n="eduTitle">
-            Excelencia de Posgrado en Economía, Datos y TI
-          </h2>
-        </header>
+        <div class="section-header">
+          <span class="section-eyebrow">Formación Académica</span>
+          <h2 class="section-title">Grados y Posgrados</h2>
+          <p class="section-lead">Doctorado en curso, tres maestrías con honores y licenciatura en informática administrativa.</p>
+        </div>
 
-        <ol class="education-timeline">
-          <li class="edu-item reveal">
-            <span class="edu-year" data-i18n="edu1Year">2025 – Presente</span>
-            <div class="edu-card">
-              <div class="edu-header">
-                <h3 class="edu-degree" data-i18n="edu1Degree">PhD (c) en Economía y Negocios</h3>
-                <span class="edu-inst">UNITEC</span>
-              </div>
-              <span class="edu-status" data-i18n="edu1Status">Candidato doctoral · En curso</span>
-            </div>
-          </li>
-
-          <li class="edu-item reveal">
-            <span class="edu-year">2024</span>
-            <div class="edu-card">
-              <div class="edu-header">
-                <h3 class="edu-degree" data-i18n="edu2Degree">Maestría en Analítica de Negocios</h3>
-                <span class="edu-inst">UNITEC</span>
-              </div>
-              <span class="edu-honor">Summa Cum Laude · <span data-i18n="goldMedal">Medalla de Oro</span></span>
-            </div>
-          </li>
-
-          <li class="edu-item reveal">
-            <span class="edu-year">2022</span>
-            <div class="edu-card">
-              <div class="edu-header">
-                <h3 class="edu-degree" data-i18n="edu3Degree">Maestría en Gestión de TI</h3>
-                <span class="edu-inst">UNITEC</span>
-              </div>
-              <span class="edu-honor">Magna Cum Laude</span>
-            </div>
-          </li>
-
-          <li class="edu-item reveal">
-            <span class="edu-year">2012</span>
-            <div class="edu-card">
-              <div class="edu-header">
-                <h3 class="edu-degree" data-i18n="edu4Degree">Maestría en Metodologías de Investigación Económica y Social</h3>
-                <span class="edu-inst">UNAH</span>
-              </div>
-              <span class="edu-honor">Magna Cum Laude · <span data-i18n="silverMedal">Medalla de Plata</span></span>
-            </div>
-          </li>
-
-          <li class="edu-item reveal">
-            <span class="edu-year">1996</span>
-            <div class="edu-card">
-              <div class="edu-header">
-                <h3 class="edu-degree" data-i18n="edu5Degree">Lic. Informática Administrativa</h3>
-                <span class="edu-inst">UNAH</span>
-              </div>
-            </div>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- Publicaciones Destacadas -->
-    <section id="publicaciones" class="publications-section" tabindex="-1" aria-labelledby="publications-heading">
-      <div class="container">
-        <header class="section-header reveal">
-          <p class="section-eyebrow" data-i18n="pubEyebrow">Producción Científica</p>
-          <h2 id="publications-heading" class="section-title" data-i18n="pubTitle">
-            Publicaciones Destacadas e Informes Nacionales
-          </h2>
-        </header>
-
-        <div class="publications-grid">
-          <article class="pub-card reveal">
-            <div class="pub-meta">
-              <span class="pub-year">2026</span>
-              <span class="pub-venue" data-i18n="pub1Status">6th LACCEI LEIRD 2026 · En revisión</span>
-            </div>
-            <h3 class="pub-title">
-              Desempeño Empresarial y Competitividad Sostenible en Mercados en Desarrollo...
-            </h3>
-            <p class="pub-authors">Rodríguez Rivera, J. R. &amp; Irias, F. D. (2026)</p>
+        <div class="edu-grid">
+          <article class="edu-card">
+            <div class="edu-year">2025 – Presente</div>
+            <h3 class="edu-degree">PhD (c) en Economía y Negocios</h3>
+            <p class="edu-inst">UNITEC</p>
+            <span class="edu-honor">Candidato doctoral · En curso</span>
           </article>
 
-          <article class="pub-card reveal">
-            <div class="pub-meta">
-              <span class="pub-year">2026</span>
-              <span class="pub-venue">24th LACCEI · Santiago, Chile</span>
-            </div>
-            <h3 class="pub-title">
-              Desigualdad Estructural y Choques Exógenos: Un Análisis de Minería de Datos sobre la Educación Media Rural en Honduras (2015–2023)
-            </h3>
-            <p class="pub-authors">Rodríguez Rivera, J. R. (2026)</p>
+          <article class="edu-card">
+            <div class="edu-year">2024</div>
+            <h3 class="edu-degree">Maestría en Analítica de Negocios</h3>
+            <p class="edu-inst">UNITEC</p>
+            <span class="edu-honor">Summa Cum Laude · Medalla de Oro</span>
           </article>
 
-          <article class="pub-card reveal">
-            <div class="pub-meta">
-              <span class="pub-year">2021</span>
-              <span class="pub-venue">INNOVARE · Vol. 10, No. 3</span>
-            </div>
-            <h3 class="pub-title">
-              Ciencia de datos a través de las TIG en el sur de Honduras (2009–2018)
-            </h3>
-            <p class="pub-authors">Rodríguez Rivera, J. R. (2021)</p>
+          <article class="edu-card">
+            <div class="edu-year">2022</div>
+            <h3 class="edu-degree">Maestría en Gestión de TI</h3>
+            <p class="edu-inst">UNITEC</p>
+            <span class="edu-honor">Magna Cum Laude</span>
           </article>
 
-          <article class="pub-card pub-card-secondary reveal">
-            <div class="pub-meta">
-              <span class="pub-year">2005–2010</span>
-              <span class="pub-venue" data-i18n="pub4Venue">Revista Yaxkin &amp; Informes Nacionales</span>
-            </div>
-            <h3 class="pub-title" data-i18n="pub4Title">
-              Publicaciones arbitradas y coautoría en informes nacionales estratégicos
-            </h3>
-            <p class="pub-desc" data-i18n="pub4Desc">
-              Artículos en <strong>Revista Yaxkin</strong> (2007, 2009, 2010) y coautoría en informes nacionales: <strong>GEO Honduras 2005</strong>, <strong>Sitio Ramsar 1000 Golfo de Fonseca</strong>, <strong>Estrategia Nacional de Biodiversidad</strong>, entre otros.
-            </p>
+          <article class="edu-card">
+            <div class="edu-year">2012</div>
+            <h3 class="edu-degree">Maestría en Metodologías de Investigación Económica y Social</h3>
+            <p class="edu-inst">UNAH</p>
+            <span class="edu-honor">Magna Cum Laude · Medalla de Plata</span>
+          </article>
+
+          <article class="edu-card">
+            <div class="edu-year">1996</div>
+            <h3 class="edu-degree">Licenciatura en Informática Administrativa</h3>
+            <p class="edu-inst">UNAH</p>
+            <span class="edu-honor">Grado Universitario</span>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Certificaciones Recientes y Destacadas (acordeones accesibles) -->
-    <section id="certificaciones" class="certifications-section" tabindex="-1" aria-labelledby="certifications-heading">
+    <!-- Contacto -->
+    <section class="section" id="contacto" style="border-bottom: none;">
       <div class="container">
-        <header class="section-header reveal">
-          <p class="section-eyebrow" data-i18n="certEyebrow">Actualización Continua</p>
-          <h2 id="certifications-heading" class="section-title" data-i18n="certTitle">
-            Certificaciones Recientes y Destacadas
-          </h2>
-        </header>
-
-        <div class="accordion-list reveal">
-          <!-- Data Science, IA & BI -->
-          <div class="accordion-item">
-            <h3 class="accordion-heading">
-              <button
-                type="button"
-                class="accordion-trigger"
-                id="cert-trigger-1"
-                aria-expanded="true"
-                aria-controls="cert-panel-1"
-              >
-                <span class="accordion-title-group">
-                  <span class="accordion-title" data-i18n="cert1Title">Data Science, IA &amp; Business Intelligence</span>
-                  <span class="accordion-count" data-i18n="cert1Count">9 certificaciones</span>
-                </span>
-                <span class="accordion-chevron" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div id="cert-panel-1" class="accordion-panel" role="region" aria-labelledby="cert-trigger-1">
-              <ul class="cert-badge-grid">
-                <li class="cert-badge cert-badge-featured">
-                  <strong>AI Fundamentals with Claude</strong>
-                  <span>Anthropic / Coursera · 2026</span>
-                </li>
-                <li class="cert-badge cert-badge-featured">
-                  <strong>Marketing Analytics</strong>
-                  <span>Coursera · 2026</span>
-                </li>
-                <li class="cert-badge cert-badge-featured">
-                  <strong>Google Looker</strong>
-                  <span>Coursera · 2026</span>
-                </li>
-                <li class="cert-badge">
-                  <strong>Python y R</strong>
-                  <span>Edutin · 2022</span>
-                </li>
-                <li class="cert-badge">
-                  <strong>Big Data</strong>
-                  <span>Edutin · 2022</span>
-                </li>
-                <li class="cert-badge">
-                  <strong>Power BI &amp; DAX</strong>
-                  <span>G-Talent · 2022</span>
-                </li>
-                <li class="cert-badge">
-                  <strong>SQL Server 2019</strong>
-                  <span>2022</span>
-                </li>
-                <li class="cert-badge">
-                  <strong>SCRUM Foundation</strong>
-                  <span>2020</span>
-                </li>
-                <li class="cert-badge">
-                  <strong data-i18n="certCensus">Estadística y Muestreo</strong>
-                  <span>U.S. Census Bureau / INE · 2001–2002</span>
-                </li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- GIS & Sensores Remotos -->
-          <div class="accordion-item">
-            <h3 class="accordion-heading">
-              <button
-                type="button"
-                class="accordion-trigger"
-                id="cert-trigger-2"
-                aria-expanded="true"
-                aria-controls="cert-panel-2"
-              >
-                <span class="accordion-title-group">
-                  <span class="accordion-title" data-i18n="cert2Title">GIS &amp; Sensores Remotos</span>
-                  <span class="accordion-count" data-i18n="cert2Count">4 especializaciones internacionales</span>
-                </span>
-                <span class="accordion-chevron" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div id="cert-panel-2" class="accordion-panel" role="region" aria-labelledby="cert-trigger-2">
-              <ul class="cert-badge-grid">
-                <li class="cert-badge">
-                  <strong>USAID GeoCenter</strong>
-                  <span>2016</span>
-                </li>
-                <li class="cert-badge">
-                  <strong>NASA / CATHALAC / SERVIR</strong>
-                  <span>2004, 2007</span>
-                </li>
-                <li class="cert-badge">
-                  <strong>ESRI Texas</strong>
-                  <span>2005</span>
-                </li>
-                <li class="cert-badge">
-                  <strong data-i18n="certItc">ITC Holanda</strong>
-                  <span>2003</span>
-                </li>
-              </ul>
-            </div>
-          </div>
-
-          <!-- Docencia Superior -->
-          <div class="accordion-item">
-            <h3 class="accordion-heading">
-              <button
-                type="button"
-                class="accordion-trigger"
-                id="cert-trigger-3"
-                aria-expanded="false"
-                aria-controls="cert-panel-3"
-              >
-                <span class="accordion-title-group">
-                  <span class="accordion-title" data-i18n="cert3Title">Docencia Superior &amp; Pedagogía</span>
-                  <span class="accordion-count" data-i18n="cert3Count">UNITEC · 2024–2025</span>
-                </span>
-                <span class="accordion-chevron" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div id="cert-panel-3" class="accordion-panel" role="region" aria-labelledby="cert-trigger-3" hidden>
-              <ul class="cert-badge-grid">
-                <li class="cert-badge">
-                  <strong data-i18n="certTeach1">IA como asistente docente</strong>
-                  <span>UNITEC · 2024–2025</span>
-                </li>
-                <li class="cert-badge">
-                  <strong data-i18n="certTeach2">IA en procesamiento de datos</strong>
-                  <span>UNITEC · 2024–2025</span>
-                </li>
-                <li class="cert-badge">
-                  <strong data-i18n="certTeach3">APA 7.ª edición</strong>
-                  <span>UNITEC · 2024–2025</span>
-                </li>
-                <li class="cert-badge">
-                  <strong data-i18n="certTeach4">Modelo Educativo Institucional</strong>
-                  <span>UNITEC · 2024–2025</span>
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Sección de Contacto -->
-    <section id="contacto" class="contact-section" tabindex="-1" aria-labelledby="contact-heading">
-      <div class="container contact-grid">
-        <div class="contact-copy reveal">
-          <p class="section-eyebrow section-eyebrow-light" data-i18n="contactEyebrow">Contacto Directo</p>
-          <h2 id="contact-heading" class="contact-title" data-i18n="contactTitle">
-            Disponible para dirección estratégica, consultoría analítica y colaboración académica
-          </h2>
-          <p class="contact-desc" data-i18n="contactDesc">
-            Tegucigalpa, Honduras · Idiomas de trabajo: Español (Nativo) e Inglés (C1/C2 - Avanzado Profesional).
-          </p>
+        <div class="section-header">
+          <span class="section-eyebrow">Contacto</span>
+          <h2 class="section-title">Correo y Perfil Profesional</h2>
+          <p class="section-lead">Contacto únicamente por correo electrónico o LinkedIn.</p>
         </div>
 
-        <div class="contact-actions reveal">
-          <div class="contact-card contact-card-email">
-            <a href="mailto:jrivera.hn@gmail.com" class="contact-main-anchor">
-              <span class="contact-card-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-                  <path d="m22 7-10 6L2 7"></path>
-                </svg>
-              </span>
-              <span class="contact-card-body">
-                <span class="contact-card-label" data-i18n="emailLabel">Correo electrónico</span>
-                <span class="contact-card-value">jrivera.hn@gmail.com</span>
-              </span>
-            </a>
-            <button
-              type="button"
-              id="copy-email-btn"
-              class="copy-btn"
-              data-copy-text="jrivera.hn@gmail.com"
-              aria-label="Copiar correo electrónico"
-              data-i18n-aria="copyEmailAria"
-            >
-              <span data-i18n="copyBtn">Copiar</span>
-            </button>
-          </div>
+        <div class="contact-grid">
+          <article class="contact-card">
+            <div>
+              <div class="contact-label">Correo electrónico</div>
+              <div class="contact-value">jrivera.hn@gmail.com</div>
+              <p class="contact-note">Para docencia, investigación, arbitraje y consultoría.</p>
+            </div>
+            <div class="contact-actions">
+              <button class="btn-sm btn-sm-navy" id="copyEmailBtn" type="button" data-email="jrivera.hn@gmail.com">Copiar correo</button>
+            </div>
+          </article>
 
-          <a href="tel:+50499500140" class="contact-card">
-            <span class="contact-card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-              </svg>
-            </span>
-            <span class="contact-card-body">
-              <span class="contact-card-label" data-i18n="phoneLabel">Teléfono / WhatsApp</span>
-              <span class="contact-card-value">+504 9950 0140</span>
-            </span>
-            <span class="contact-card-arrow" aria-hidden="true">↗</span>
-          </a>
-
-          <a
-            href="https://www.linkedin.com/in/jrrodriguezr"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="contact-card"
-          >
-            <span class="contact-card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                <rect x="2" y="9" width="4" height="12"></rect>
-                <circle cx="4" cy="4" r="2"></circle>
-              </svg>
-            </span>
-            <span class="contact-card-body">
-              <span class="contact-card-label">LinkedIn</span>
-              <span class="contact-card-value">linkedin.com/in/jrrodriguezr</span>
-            </span>
-            <span class="contact-card-arrow" aria-hidden="true">↗</span>
-          </a>
-
-          <button type="button" class="contact-card contact-card-cta" data-print-cv>
-            <span class="contact-card-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 3v12"></path>
-                <path d="m7 10 5 5 5-5"></path>
-                <path d="M5 21h14"></path>
-              </svg>
-            </span>
-            <span class="contact-card-body">
-              <span class="contact-card-label" data-i18n="cvLabel">Currículum Vitae Ejecutivo</span>
-              <span class="contact-card-value" data-i18n="cvValue">Descargar CV en PDF (vista limpia de impresión)</span>
-            </span>
-            <span class="contact-card-arrow" aria-hidden="true">↓</span>
-          </button>
-
-          <p id="copy-status" class="copy-status" role="status" aria-live="polite"></p>
+          <article class="contact-card">
+            <div>
+              <div class="contact-label">Perfil profesional</div>
+              <div class="contact-value">LinkedIn</div>
+              <p class="contact-note">Perfil profesional y académico.</p>
+            </div>
+            <div class="contact-actions">
+              <a class="btn-sm btn-sm-navy" href="https://www.linkedin.com/in/jrrodriguezr" target="_blank" rel="noopener noreferrer">Visitar perfil ↗</a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -743,13 +2065,123 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p class="footer-copy">
-        © <span id="current-year">2026</span> Jesús Ricardo Rodríguez Rivera · Tegucigalpa, Honduras
-      </p>
-      <a href="#inicio" class="back-to-top" data-i18n="backToTop">Volver arriba ↑</a>
+      <span>© 2026 Jesús Ricardo Rodríguez Rivera · Docente &amp; Investigador · Tegucigalpa, Honduras</span>
+      <a href="#inicio">Volver arriba ↑</a>
     </div>
   </footer>
 
-  <script src="./script.js" defer></script>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const navToggle = document.getElementById('navToggle');
+      const navMenu = document.getElementById('navMenu');
+      const toast = document.getElementById('toast');
+      let toastTimer;
+
+      function showToast(message) {
+        toast.textContent = message;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+      }
+
+      if (navToggle && navMenu) {
+        navToggle.addEventListener('click', () => {
+          const isOpen = navMenu.classList.toggle('open');
+          navToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+        navMenu.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => {
+            navMenu.classList.remove('open');
+            navToggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // Filters
+      document.querySelectorAll('.filter-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const group = btn.dataset.filterGroup;
+          const filter = btn.dataset.filter;
+
+          document.querySelectorAll(`.filter-btn[data-filter-group="${group}"]`)
+            .forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+
+          if (group === 'exp') {
+            document.querySelectorAll('#expList .exp-card').forEach(card => {
+              const cats = (card.dataset.category || '').split(/\s+/);
+              card.classList.toggle('hidden', filter !== 'all' && !cats.includes(filter));
+            });
+          } else if (group === 'pub') {
+            const coautoriaBlock = document.getElementById('coautoriasBlock');
+            document.querySelectorAll('#pubList .pub-card').forEach(card => {
+              const cats = (card.dataset.category || '').split(/\s+/);
+              card.classList.toggle('hidden', filter !== 'all' && !cats.includes(filter));
+            });
+            if (coautoriaBlock) {
+              coautoriaBlock.classList.toggle('hidden', filter !== 'all' && filter !== 'coautoria');
+            }
+          } else if (group === 'cert') {
+            document.querySelectorAll('#certGrid .cert-area').forEach(area => {
+              const cats = (area.dataset.category || '').split(/\s+/);
+              area.classList.toggle('hidden', filter !== 'all' && !cats.includes(filter));
+            });
+          }
+        });
+      });
+
+      // Live search inside certifications
+      const certSearch = document.getElementById('certSearch');
+      if (certSearch) {
+        certSearch.addEventListener('input', () => {
+          const q = certSearch.value.trim().toLowerCase();
+          document.querySelectorAll('#certGrid .cert-area').forEach(area => {
+            let visibleCount = 0;
+            area.querySelectorAll('.cert-item').forEach(item => {
+              const match = !q || item.textContent.toLowerCase().includes(q);
+              item.classList.toggle('hidden', !match);
+              if (match) visibleCount++;
+            });
+            if (q) {
+              area.classList.toggle('hidden', visibleCount === 0);
+            } else {
+              const activeCertBtn = document.querySelector('.filter-btn[data-filter-group="cert"].active');
+              const activeFilter = activeCertBtn ? activeCertBtn.dataset.filter : 'all';
+              const cats = (area.dataset.category || '').split(/\s+/);
+              area.classList.toggle('hidden', activeFilter !== 'all' && !cats.includes(activeFilter));
+            }
+          });
+        });
+      }
+
+      // Copy email
+      const copyEmailBtn = document.getElementById('copyEmailBtn');
+      if (copyEmailBtn) {
+        copyEmailBtn.addEventListener('click', async () => {
+          const email = copyEmailBtn.dataset.email;
+          try {
+            await navigator.clipboard.writeText(email);
+            showToast('Correo copiado: ' + email);
+          } catch {
+            showToast('No se pudo copiar automáticamente.');
+          }
+        });
+      }
+
+      // Copy APA citation
+      document.querySelectorAll('.copy-cite').forEach(btn => {
+        btn.addEventListener('click', async () => {
+          try {
+            await navigator.clipboard.writeText(btn.dataset.cite);
+            showToast('Cita APA copiada al portapapeles');
+          } catch {
+            showToast('No se pudo copiar la cita.');
+          }
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
